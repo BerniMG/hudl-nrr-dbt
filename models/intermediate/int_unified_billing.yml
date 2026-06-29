@@ -1,0 +1,46 @@
+version: 2
+
+models:
+  - name: int_unified_billing
+    description: >
+      Unified recurring revenue across Zuora (enterprise subscriptions) and
+      Stripe (acquired-company transactions), normalised to a single grain: one
+      row per customer, per source system, per calendar month, with the active
+      MRR in USD. Zuora charge versions are exploded across their effective
+      months; Stripe's recurring invoice line items (plans + add-ons) are summed
+      per customer per month, after one-off and failed lines are filtered out.
+      Only months with positive recurring revenue are present.
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns:
+            - customer_key
+            - billing_month
+    columns:
+      - name: customer_key
+        description: >
+          Surrogate key for the customer, hashed from source_system + customer_id
+          so the two disjoint id spaces never collide.
+        tests:
+          - not_null
+      - name: source_system
+        description: Billing system the revenue originates from.
+        tests:
+          - not_null
+          - accepted_values:
+              values: ["zuora", "stripe"]
+      - name: customer_id
+        description: Native customer id within the source system.
+        tests:
+          - not_null
+      - name: customer_name
+        description: Human-readable customer name (account name or billing email).
+      - name: billing_month
+        description: First-of-month date the MRR applies to.
+        tests:
+          - not_null
+      - name: mrr
+        description: Monthly recurring revenue active in the month, in USD.
+        tests:
+          - not_null
+          - dbt_utils.expression_is_true:
+              expression: "> 0"

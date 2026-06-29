@@ -1,0 +1,526 @@
+invoice_line_item_id,invoice_id,customer_id,customer_email,subscription_id,product,price_type,period_start,period_end,amount,amount_refunded,currency,status,created,_synced_at
+il_0000000001,in_0000000001,cus_a1,billing+cus_a1@acquiredco.example,,Onboarding & setup,one_time,2025-01-01,2025-01-01,29900,0,usd,paid,1735914059,2026-06-30 02:45:00
+il_0000000002,in_0000000002,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2025-01-01,2025-02-01,29900,0,usd,paid,1736215229,2026-06-30 02:45:00
+il_0000000003,in_0000000003,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2025-02-01,2025-03-01,29900,0,usd,paid,1738778764,2026-06-30 02:45:00
+il_0000000004,in_0000000004,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2025-03-01,2025-04-01,29900,0,usd,paid,1741156336,2026-06-30 02:45:00
+il_0000000005,in_0000000005,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2025-04-01,2025-05-01,29900,0,usd,paid,1743594964,2026-06-30 02:45:00
+il_0000000006,in_0000000006,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2025-05-01,2025-06-01,29900,0,usd,paid,1746184690,2026-06-30 02:45:00
+il_0000000007,in_0000000007,cus_a1,billing+cus_a1@acquiredco.example,,Usage overage,one_time,2025-05-01,2025-05-01,9600,0,usd,paid,1746639919,2026-06-30 02:45:00
+il_0000000008,in_0000000008,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2025-06-01,2025-07-01,29900,0,usd,paid,1749155580,2026-06-30 02:45:00
+il_0000000009,in_0000000009,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2025-07-01,2025-08-01,29900,0,usd,paid,1751822399,2026-06-30 02:45:00
+il_0000000010,in_0000000010,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2025-08-01,2025-09-01,29900,0,usd,paid,1754452568,2026-06-30 02:45:00
+il_0000000011,in_0000000011,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2025-09-01,2025-10-01,29900,0,usd,paid,1756871766,2026-06-30 02:45:00
+il_0000000012,in_0000000012,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2025-10-01,2025-11-01,29900,0,usd,paid,1759770557,2026-06-30 02:45:00
+il_0000000013,in_0000000013,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2025-11-01,2025-12-01,29900,0,usd,paid,1762197225,2026-06-30 02:45:00
+il_0000000014,in_0000000014,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2025-12-01,2026-01-01,29900,0,usd,paid,1764744220,2026-06-30 02:45:00
+il_0000000015,in_0000000015,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2026-01-01,2026-02-01,29900,0,usd,paid,1767774751,2026-06-30 02:45:00
+il_0000000016,in_0000000016,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2026-02-01,2026-03-01,29900,0,usd,paid,1770080740,2026-06-30 02:45:00
+il_0000000017,in_0000000017,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2026-03-01,2026-04-01,29900,0,usd,paid,1772611320,2026-06-30 02:45:00
+il_0000000018,in_0000000018,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2026-04-01,2026-05-01,29900,0,usd,paid,1775191216,2026-06-30 02:45:00
+il_0000000019,in_0000000019,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2026-05-01,2026-06-01,29900,0,usd,paid,1777764515,2026-06-30 02:45:00
+il_0000000020,in_0000000020,cus_a1,billing+cus_a1@acquiredco.example,sub_a1,Pro plan,recurring,2026-06-01,2026-07-01,29900,0,usd,paid,1780752900,2026-06-30 02:45:00
+il_0000000021,in_0000000021,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2025-01-01,2025-02-01,14900,0,usd,paid,1735700204,2026-06-30 02:45:00
+il_0000000022,in_0000000022,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2025-02-01,2025-03-01,14900,0,usd,paid,1738515773,2026-06-30 02:45:00
+il_0000000023,in_0000000023,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2025-03-01,2025-04-01,14900,0,usd,paid,1741026909,2026-06-30 02:45:00
+il_0000000024,in_0000000024,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2025-04-01,2025-05-01,14900,0,usd,paid,1743739339,2026-06-30 02:45:00
+il_0000000025,in_0000000025,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2025-05-01,2025-06-01,14900,0,usd,paid,1746237442,2026-06-30 02:45:00
+il_0000000026,in_0000000026,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2025-06-01,2025-07-01,14900,0,usd,paid,1748898942,2026-06-30 02:45:00
+il_0000000027,in_0000000027,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2025-07-01,2025-08-01,14900,0,usd,paid,1751370575,2026-06-30 02:45:00
+il_0000000028,in_0000000028,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2025-08-01,2025-09-01,14900,0,usd,paid,1754573987,2026-06-30 02:45:00
+il_0000000029,in_0000000029,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2025-09-01,2025-10-01,14900,0,usd,paid,1756799710,2026-06-30 02:45:00
+il_0000000030,in_0000000030,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2025-10-01,2025-11-01,14900,0,usd,paid,1759816586,2026-06-30 02:45:00
+il_0000000031,in_0000000031,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2025-11-01,2025-12-01,14900,0,usd,paid,1761976079,2026-06-30 02:45:00
+il_0000000032,in_0000000032,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2025-12-01,2026-01-01,14900,0,usd,paid,1764769902,2026-06-30 02:45:00
+il_0000000033,in_0000000033,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2026-01-01,2026-02-01,14900,0,usd,paid,1767829875,2026-06-30 02:45:00
+il_0000000034,in_0000000034,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2026-02-01,2026-03-01,14900,0,usd,paid,1770097844,2026-06-30 02:45:00
+il_0000000035,in_0000000035,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2026-03-01,2026-04-01,14900,0,usd,paid,1772369702,2026-06-30 02:45:00
+il_0000000036,in_0000000036,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2026-04-01,2026-05-01,14900,0,usd,paid,1775574852,2026-06-30 02:45:00
+il_0000000037,in_0000000037,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2026-05-01,2026-06-01,14900,0,usd,paid,1778163739,2026-06-30 02:45:00
+il_0000000038,in_0000000038,cus_a2,billing+cus_a2@acquiredco.example,sub_a2,Growth plan,recurring,2026-06-01,2026-07-01,14900,0,usd,paid,1780816441,2026-06-30 02:45:00
+il_0000000039,in_0000000039,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2025-01-01,2025-02-01,5900,0,usd,paid,1736144721,2026-06-30 02:45:00
+il_0000000040,in_0000000040,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2025-02-01,2025-03-01,5900,0,usd,paid,1738550957,2026-06-30 02:45:00
+il_0000000041,in_0000000041,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2025-03-01,2025-04-01,5900,0,usd,paid,1741033945,2026-06-30 02:45:00
+il_0000000042,in_0000000042,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2025-04-01,2025-05-01,5900,0,usd,paid,1743960061,2026-06-30 02:45:00
+il_0000000043,in_0000000043,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2025-05-01,2025-06-01,5900,0,usd,paid,1746087097,2026-06-30 02:45:00
+il_0000000044,in_0000000044,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2025-06-01,2025-07-01,5900,0,usd,paid,1748912798,2026-06-30 02:45:00
+il_0000000045,in_0000000045,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2025-07-01,2025-08-01,5900,0,usd,paid,1751629610,2026-06-30 02:45:00
+il_0000000046,in_0000000046,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2025-08-01,2025-09-01,5900,0,usd,paid,1754228312,2026-06-30 02:45:00
+il_0000000047,in_0000000047,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2025-09-01,2025-10-01,5900,0,usd,paid,1756731456,2026-06-30 02:45:00
+il_0000000048,in_0000000048,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2025-10-01,2025-11-01,5900,0,usd,paid,1759392165,2026-06-30 02:45:00
+il_0000000049,in_0000000049,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2025-11-01,2025-12-01,5900,0,usd,paid,1762216439,2026-06-30 02:45:00
+il_0000000050,in_0000000050,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2025-12-01,2026-01-01,5900,0,usd,paid,1765129426,2026-06-30 02:45:00
+il_0000000051,in_0000000051,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2026-01-01,2026-02-01,5900,0,usd,paid,1767742932,2026-06-30 02:45:00
+il_0000000052,in_0000000052,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2026-02-01,2026-03-01,5900,0,usd,paid,1770123882,2026-06-30 02:45:00
+il_0000000053,in_0000000053,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2026-03-01,2026-04-01,5900,0,usd,paid,1772565642,2026-06-30 02:45:00
+il_0000000054,in_0000000054,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2026-04-01,2026-05-01,5900,0,usd,paid,1775533617,2026-06-30 02:45:00
+il_0000000055,in_0000000055,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2026-05-01,2026-06-01,5900,0,usd,paid,1777825182,2026-06-30 02:45:00
+il_0000000056,in_0000000056,cus_b6,billing+cus_b6@acquiredco.example,sub_b6,Starter plan,recurring,2026-06-01,2026-07-01,5900,0,usd,paid,1780568744,2026-06-30 02:45:00
+il_0000000057,in_0000000057,cus_b7,billing+cus_b7@acquiredco.example,,Onboarding & setup,one_time,2025-01-01,2025-01-01,79900,0,usd,paid,1735924092,2026-06-30 02:45:00
+il_0000000058,in_0000000058,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2025-01-01,2025-02-01,79900,0,usd,paid,1736025883,2026-06-30 02:45:00
+il_0000000059,in_0000000059,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2025-02-01,2025-03-01,79900,0,usd,paid,1738820376,2026-06-30 02:45:00
+il_0000000060,in_0000000060,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2025-03-01,2025-04-01,79900,0,usd,paid,1741005353,2026-06-30 02:45:00
+il_0000000061,in_0000000061,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2025-04-01,2025-05-01,79900,0,usd,paid,1743499093,2026-06-30 02:45:00
+il_0000000062,in_0000000062,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2025-05-01,2025-06-01,79900,0,usd,paid,1746383921,2026-06-30 02:45:00
+il_0000000063,in_0000000063,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2025-06-01,2025-07-01,79900,0,usd,paid,1748960908,2026-06-30 02:45:00
+il_0000000064,in_0000000064,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2025-07-01,2025-08-01,79900,0,usd,paid,1751783550,2026-06-30 02:45:00
+il_0000000065,in_0000000065,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2025-08-01,2025-09-01,79900,0,usd,paid,1754608242,2026-06-30 02:45:00
+il_0000000066,in_0000000066,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2025-09-01,2025-10-01,79900,0,usd,paid,1756719162,2026-06-30 02:45:00
+il_0000000067,in_0000000067,cus_b7,billing+cus_b7@acquiredco.example,,Usage overage,one_time,2025-09-01,2025-09-01,12100,0,usd,paid,1757066752,2026-06-30 02:45:00
+il_0000000068,in_0000000068,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2025-10-01,2025-11-01,79900,0,usd,paid,1759822999,2026-06-30 02:45:00
+il_0000000069,in_0000000069,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2025-11-01,2025-12-01,79900,0,usd,paid,1762063741,2026-06-30 02:45:00
+il_0000000070,in_0000000070,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2025-12-01,2026-01-01,79900,0,usd,paid,1764574239,2026-06-30 02:45:00
+il_0000000071,in_0000000071,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2026-01-01,2026-02-01,79900,0,usd,paid,1767752966,2026-06-30 02:45:00
+il_0000000072,in_0000000072,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2026-02-01,2026-03-01,79900,0,usd,paid,1770416671,2026-06-30 02:45:00
+il_0000000073,in_0000000073,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2026-03-01,2026-04-01,79900,0,usd,paid,1772608181,2026-06-30 02:45:00
+il_0000000074,in_0000000074,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2026-04-01,2026-05-01,79900,0,usd,paid,1775437068,2026-06-30 02:45:00
+il_0000000075,in_0000000075,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2026-05-01,2026-06-01,79900,0,usd,paid,1778125767,2026-06-30 02:45:00
+il_0000000076,in_0000000076,cus_b7,billing+cus_b7@acquiredco.example,sub_b7,Enterprise plan,recurring,2026-06-01,2026-07-01,79900,0,usd,paid,1780379504,2026-06-30 02:45:00
+il_0000000077,in_0000000077,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2025-01-01,2025-02-01,9900,0,gbp,paid,1736085815,2026-06-30 02:45:00
+il_0000000078,in_0000000078,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2025-02-01,2025-03-01,9900,0,gbp,paid,1738466948,2026-06-30 02:45:00
+il_0000000079,in_0000000079,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2025-03-01,2025-04-01,9900,0,gbp,paid,1741358553,2026-06-30 02:45:00
+il_0000000080,in_0000000080,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2025-04-01,2025-05-01,9900,0,gbp,paid,1743880848,2026-06-30 02:45:00
+il_0000000081,in_0000000081,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2025-05-01,2025-06-01,9900,0,gbp,paid,1746388366,2026-06-30 02:45:00
+il_0000000082,in_0000000082,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2025-06-01,2025-07-01,9900,0,gbp,paid,1749131638,2026-06-30 02:45:00
+il_0000000083,in_0000000083,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2025-07-01,2025-08-01,9900,0,gbp,paid,1751727430,2026-06-30 02:45:00
+il_0000000084,in_0000000084,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2025-08-01,2025-09-01,9900,0,gbp,paid,1754494096,2026-06-30 02:45:00
+il_0000000085,in_0000000085,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2025-09-01,2025-10-01,9900,0,gbp,paid,1757231620,2026-06-30 02:45:00
+il_0000000086,in_0000000086,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2025-10-01,2025-11-01,9900,0,gbp,paid,1759509100,2026-06-30 02:45:00
+il_0000000087,in_0000000087,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2025-11-01,2025-12-01,9900,0,gbp,paid,1762072084,2026-06-30 02:45:00
+il_0000000088,in_0000000088,cus_c5,billing+cus_c5@acquiredco.example,,Usage overage,one_time,2025-11-01,2025-11-01,13100,0,gbp,paid,1762154241,2026-06-30 02:45:00
+il_0000000089,in_0000000089,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2025-12-01,2026-01-01,9900,0,gbp,paid,1764781508,2026-06-30 02:45:00
+il_0000000090,in_0000000090,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2026-01-01,2026-02-01,9900,0,gbp,paid,1767338684,2026-06-30 02:45:00
+il_0000000091,in_0000000091,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2026-02-01,2026-03-01,9900,0,gbp,paid,1770070384,2026-06-30 02:45:00
+il_0000000092,in_0000000092,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2026-03-01,2026-04-01,9900,0,gbp,paid,1772630494,2026-06-30 02:45:00
+il_0000000093,in_0000000093,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2026-04-01,2026-05-01,9900,0,gbp,paid,1775307793,2026-06-30 02:45:00
+il_0000000094,in_0000000094,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2026-05-01,2026-06-01,9900,0,gbp,paid,1778160297,2026-06-30 02:45:00
+il_0000000095,in_0000000095,cus_c5,billing+cus_c5@acquiredco.example,sub_c5,Starter plan,recurring,2026-06-01,2026-07-01,9900,0,gbp,paid,1780857841,2026-06-30 02:45:00
+il_0000000096,in_0000000096,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2025-01-01,2025-02-01,27900,0,usd,paid,1736274270,2026-06-30 02:45:00
+il_0000000097,in_0000000097,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2025-02-01,2025-03-01,27900,0,usd,paid,1738408788,2026-06-30 02:45:00
+il_0000000098,in_0000000098,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2025-03-01,2025-04-01,27900,0,usd,paid,1741095287,2026-06-30 02:45:00
+il_0000000099,in_0000000099,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2025-04-01,2025-05-01,27900,0,usd,paid,1743961898,2026-06-30 02:45:00
+il_0000000100,in_0000000100,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2025-05-01,2025-06-01,27900,0,usd,paid,1746198857,2026-06-30 02:45:00
+il_0000000101,in_0000000101,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2025-07-01,2025-08-01,27900,0,usd,paid,1751641284,2026-06-30 02:45:00
+il_0000000102,in_0000000102,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2025-08-01,2025-09-01,27900,0,usd,paid,1754257431,2026-06-30 02:45:00
+il_0000000103,in_0000000103,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2025-09-01,2025-10-01,27900,0,usd,paid,1757027453,2026-06-30 02:45:00
+il_0000000104,in_0000000104,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2025-10-01,2025-11-01,27900,0,usd,paid,1759552774,2026-06-30 02:45:00
+il_0000000105,in_0000000105,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2025-11-01,2025-12-01,27900,0,usd,paid,1762000656,2026-06-30 02:45:00
+il_0000000106,in_0000000106,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2025-12-01,2026-01-01,27900,0,usd,paid,1764979541,2026-06-30 02:45:00
+il_0000000107,in_0000000107,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2026-01-01,2026-02-01,27900,0,usd,paid,1767502529,2026-06-30 02:45:00
+il_0000000108,in_0000000108,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2026-02-01,2026-03-01,27900,0,usd,paid,1769994984,2026-06-30 02:45:00
+il_0000000109,in_0000000109,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2026-03-01,2026-04-01,27900,0,usd,paid,1772519360,2026-06-30 02:45:00
+il_0000000110,in_0000000110,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2026-04-01,2026-05-01,27900,0,usd,paid,1775218668,2026-06-30 02:45:00
+il_0000000111,in_0000000111,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2026-05-01,2026-06-01,27900,0,usd,paid,1778159813,2026-06-30 02:45:00
+il_0000000112,in_0000000112,cus_c7,billing+cus_c7@acquiredco.example,sub_c7,Pro plan,recurring,2026-06-01,2026-07-01,27900,0,usd,paid,1780326107,2026-06-30 02:45:00
+il_0000000113,in_0000000113,cus_c9,billing+cus_c9@acquiredco.example,sub_c9,Growth plan,recurring,2025-01-01,2025-02-01,12900,0,usd,paid,1736040134,2026-06-30 02:45:00
+il_0000000114,in_0000000114,cus_c9,billing+cus_c9@acquiredco.example,sub_c9,Growth plan,recurring,2025-02-01,2025-03-01,12900,0,usd,paid,1738810181,2026-06-30 02:45:00
+il_0000000115,in_0000000115,cus_c9,billing+cus_c9@acquiredco.example,sub_c9,Growth plan,recurring,2025-03-01,2025-04-01,12900,0,usd,paid,1740788112,2026-06-30 02:45:00
+il_0000000116,in_0000000116,cus_c9,billing+cus_c9@acquiredco.example,sub_c9,Growth plan,recurring,2025-06-01,2025-07-01,12900,0,usd,paid,1749256749,2026-06-30 02:45:00
+il_0000000117,in_0000000117,cus_c9,billing+cus_c9@acquiredco.example,sub_c9,Growth plan,recurring,2025-07-01,2025-08-01,12900,0,usd,paid,1751430642,2026-06-30 02:45:00
+il_0000000118,in_0000000118,cus_c9,billing+cus_c9@acquiredco.example,sub_c9,Growth plan,recurring,2025-08-01,2025-09-01,12900,0,usd,paid,1754072009,2026-06-30 02:45:00
+il_0000000119,in_0000000119,cus_c9,billing+cus_c9@acquiredco.example,sub_c9,Growth plan,recurring,2025-09-01,2025-10-01,12900,0,usd,paid,1757148563,2026-06-30 02:45:00
+il_0000000120,in_0000000120,cus_c9,billing+cus_c9@acquiredco.example,sub_c9,Growth plan,recurring,2025-10-01,2025-11-01,12900,0,usd,paid,1759433927,2026-06-30 02:45:00
+il_0000000121,in_0000000121,cus_c9,billing+cus_c9@acquiredco.example,sub_c9,Growth plan,recurring,2025-11-01,2025-12-01,12900,0,usd,paid,1762400992,2026-06-30 02:45:00
+il_0000000122,in_0000000122,cus_c9,billing+cus_c9@acquiredco.example,sub_c9,Growth plan,recurring,2025-12-01,2026-01-01,12900,0,usd,paid,1764666397,2026-06-30 02:45:00
+il_0000000123,in_0000000123,cus_c9,billing+cus_c9@acquiredco.example,sub_c9,Growth plan,recurring,2026-01-01,2026-02-01,12900,0,usd,paid,1767260203,2026-06-30 02:45:00
+il_0000000124,in_0000000124,cus_c9,billing+cus_c9@acquiredco.example,sub_c9,Growth plan,recurring,2026-02-01,2026-03-01,12900,0,usd,paid,1770209112,2026-06-30 02:45:00
+il_0000000125,in_0000000125,cus_c9,billing+cus_c9@acquiredco.example,sub_c9,Growth plan,recurring,2026-03-01,2026-04-01,12900,0,usd,paid,1772390693,2026-06-30 02:45:00
+il_0000000126,in_0000000126,cus_c9,billing+cus_c9@acquiredco.example,sub_c9,Growth plan,recurring,2026-04-01,2026-05-01,12900,0,usd,paid,1775459204,2026-06-30 02:45:00
+il_0000000127,in_0000000127,cus_c9,billing+cus_c9@acquiredco.example,sub_c9,Growth plan,recurring,2026-05-01,2026-06-01,12900,0,usd,paid,1778147683,2026-06-30 02:45:00
+il_0000000128,in_0000000128,cus_c9,billing+cus_c9@acquiredco.example,sub_c9,Growth plan,recurring,2026-06-01,2026-07-01,12900,0,usd,paid,1780631436,2026-06-30 02:45:00
+il_0000000129,in_0000000129,cus_c1,billing+cus_c1@acquiredco.example,sub_c1,Growth plan,recurring,2025-04-01,2025-05-01,11900,0,eur,paid,1743988954,2026-06-30 02:45:00
+il_0000000130,in_0000000130,cus_c1,billing+cus_c1@acquiredco.example,sub_c1,Growth plan,recurring,2025-05-01,2025-06-01,11900,0,eur,paid,1746393784,2026-06-30 02:45:00
+il_0000000131,in_0000000131,cus_c1,billing+cus_c1@acquiredco.example,sub_c1,Growth plan,recurring,2025-06-01,2025-07-01,11900,0,eur,paid,1749154860,2026-06-30 02:45:00
+il_0000000132,in_0000000132,cus_c1,billing+cus_c1@acquiredco.example,sub_c1,Growth plan,recurring,2025-07-01,2025-08-01,11900,0,eur,paid,1751896351,2026-06-30 02:45:00
+il_0000000133,in_0000000133,cus_c1,billing+cus_c1@acquiredco.example,sub_c1,Growth plan,recurring,2025-08-01,2025-09-01,11900,0,eur,paid,1754054620,2026-06-30 02:45:00
+il_0000000134,in_0000000134,cus_c1,billing+cus_c1@acquiredco.example,sub_c1,Growth plan,recurring,2025-09-01,2025-10-01,11900,0,eur,paid,1757256309,2026-06-30 02:45:00
+il_0000000135,in_0000000135,cus_c1,billing+cus_c1@acquiredco.example,sub_c1,Growth plan,recurring,2025-10-01,2025-11-01,11900,0,eur,paid,1759556793,2026-06-30 02:45:00
+il_0000000136,in_0000000136,cus_c1,billing+cus_c1@acquiredco.example,sub_c1,Growth plan,recurring,2025-11-01,2025-12-01,11900,0,eur,paid,1762418391,2026-06-30 02:45:00
+il_0000000137,in_0000000137,cus_c1,billing+cus_c1@acquiredco.example,sub_c1,Growth plan,recurring,2025-12-01,2026-01-01,11900,0,eur,paid,1764948567,2026-06-30 02:45:00
+il_0000000138,in_0000000138,cus_c1,billing+cus_c1@acquiredco.example,sub_c1,Growth plan,recurring,2026-01-01,2026-02-01,11900,0,eur,paid,1767829037,2026-06-30 02:45:00
+il_0000000139,in_0000000139,cus_c1,billing+cus_c1@acquiredco.example,sub_c1,Growth plan,recurring,2026-02-01,2026-03-01,11900,0,eur,paid,1770105239,2026-06-30 02:45:00
+il_0000000140,in_0000000140,cus_c1,billing+cus_c1@acquiredco.example,sub_c1,Growth plan,recurring,2026-03-01,2026-04-01,11900,0,eur,paid,1772355388,2026-06-30 02:45:00
+il_0000000141,in_0000000141,cus_c1,billing+cus_c1@acquiredco.example,sub_c1,Growth plan,recurring,2026-04-01,2026-05-01,11900,0,eur,paid,1775140599,2026-06-30 02:45:00
+il_0000000142,in_0000000142,cus_c1,billing+cus_c1@acquiredco.example,sub_c1,Growth plan,recurring,2026-05-01,2026-06-01,11900,0,eur,paid,1778070061,2026-06-30 02:45:00
+il_0000000143,in_0000000143,cus_c1,billing+cus_c1@acquiredco.example,sub_c1,Growth plan,recurring,2026-06-01,2026-07-01,11900,0,eur,paid,1780567891,2026-06-30 02:45:00
+il_0000000144,in_0000000144,cus_d4,billing+cus_d4@acquiredco.example,sub_d4,Growth plan,recurring,2025-07-01,2025-08-01,21900,0,usd,paid,1751457076,2026-06-30 02:45:00
+il_0000000145,in_0000000145,cus_d4,billing+cus_d4@acquiredco.example,sub_d4,Growth plan,recurring,2025-08-01,2025-09-01,21900,0,usd,paid,1754211398,2026-06-30 02:45:00
+il_0000000146,in_0000000146,cus_d4,billing+cus_d4@acquiredco.example,sub_d4,Growth plan,recurring,2025-09-01,2025-10-01,21900,0,usd,paid,1757147700,2026-06-30 02:45:00
+il_0000000147,in_0000000147,cus_d4,billing+cus_d4@acquiredco.example,sub_d4,Growth plan,recurring,2025-10-01,2025-11-01,21900,0,usd,paid,1759644315,2026-06-30 02:45:00
+il_0000000148,in_0000000148,cus_d4,billing+cus_d4@acquiredco.example,sub_d4,Growth plan,recurring,2025-11-01,2025-12-01,21900,0,usd,paid,1762435895,2026-06-30 02:45:00
+il_0000000149,in_0000000149,cus_d4,billing+cus_d4@acquiredco.example,sub_d4,Growth plan,recurring,2025-12-01,2026-01-01,21900,0,usd,paid,1765093470,2026-06-30 02:45:00
+il_0000000150,in_0000000150,cus_d4,billing+cus_d4@acquiredco.example,sub_d4,Growth plan,recurring,2026-02-01,2026-03-01,21900,0,usd,paid,1770417088,2026-06-30 02:45:00
+il_0000000151,in_0000000151,cus_d4,billing+cus_d4@acquiredco.example,sub_d4,Growth plan,recurring,2026-03-01,2026-04-01,21900,0,usd,paid,1772841918,2026-06-30 02:45:00
+il_0000000152,in_0000000152,cus_d4,billing+cus_d4@acquiredco.example,sub_d4,Growth plan,recurring,2026-04-01,2026-05-01,21900,0,usd,paid,1775133855,2026-06-30 02:45:00
+il_0000000153,in_0000000153,cus_d4,billing+cus_d4@acquiredco.example,sub_d4,Growth plan,recurring,2026-05-01,2026-06-01,21900,0,usd,paid,1777844243,2026-06-30 02:45:00
+il_0000000154,in_0000000154,cus_d4,billing+cus_d4@acquiredco.example,sub_d4,Growth plan,recurring,2026-06-01,2026-07-01,21900,0,usd,paid,1780594402,2026-06-30 02:45:00
+il_0000000155,in_0000000155,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2025-01-01,2025-02-01,18900,0,usd,paid,1736033721,2026-06-30 02:45:00
+il_0000000156,in_0000000156,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2025-02-01,2025-03-01,18900,0,usd,paid,1738621757,2026-06-30 02:45:00
+il_0000000157,in_0000000157,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2025-03-01,2025-04-01,18900,0,usd,paid,1740989647,2026-06-30 02:45:00
+il_0000000158,in_0000000158,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2025-04-01,2025-05-01,18900,0,usd,paid,1743920407,2026-06-30 02:45:00
+il_0000000159,in_0000000159,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2025-05-01,2025-06-01,18900,0,usd,paid,1746553724,2026-06-30 02:45:00
+il_0000000160,in_0000000160,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2025-06-01,2025-07-01,18900,0,usd,paid,1748844827,2026-06-30 02:45:00
+il_0000000161,in_0000000161,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2025-07-01,2025-08-01,18900,0,usd,paid,1751618797,2026-06-30 02:45:00
+il_0000000162,in_0000000162,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2025-08-01,2025-09-01,18900,0,usd,paid,1754584698,2026-06-30 02:45:00
+il_0000000163,in_0000000163,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2025-09-01,2025-10-01,18900,9400,usd,paid,1756707494,2026-06-30 02:45:00
+il_0000000164,in_0000000164,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2025-10-01,2025-11-01,18900,0,usd,paid,1759468740,2026-06-30 02:45:00
+il_0000000165,in_0000000165,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2025-11-01,2025-12-01,18900,0,usd,paid,1762448897,2026-06-30 02:45:00
+il_0000000166,in_0000000166,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2025-12-01,2026-01-01,18900,0,usd,paid,1764552918,2026-06-30 02:45:00
+il_0000000167,in_0000000167,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2026-01-01,2026-02-01,18900,0,usd,paid,1767674455,2026-06-30 02:45:00
+il_0000000168,in_0000000168,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2026-02-01,2026-03-01,18900,0,usd,paid,1770476815,2026-06-30 02:45:00
+il_0000000169,in_0000000169,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2026-03-01,2026-04-01,18900,0,usd,paid,1772389110,2026-06-30 02:45:00
+il_0000000170,in_0000000170,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2026-04-01,2026-05-01,18900,0,usd,paid,1775312471,2026-06-30 02:45:00
+il_0000000171,in_0000000171,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2026-05-01,2026-06-01,18900,0,usd,paid,1777625730,2026-06-30 02:45:00
+il_0000000172,in_0000000172,cus_c2,billing+cus_c2@acquiredco.example,sub_c2,Growth plan,recurring,2026-06-01,2026-07-01,18900,0,usd,paid,1780280731,2026-06-30 02:45:00
+il_0000000173,in_0000000173,cus_a3,billing+cus_a3@acquiredco.example,,Onboarding & setup,one_time,2025-01-01,2025-01-01,14900,0,usd,paid,1735756843,2026-06-30 02:45:00
+il_0000000174,in_0000000174,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2025-01-01,2025-02-01,14900,0,usd,paid,1735704591,2026-06-30 02:45:00
+il_0000000175,in_0000000175,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2025-02-01,2025-03-01,14900,0,usd,paid,1738746315,2026-06-30 02:45:00
+il_0000000176,in_0000000176,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2025-03-01,2025-04-01,14900,0,usd,paid,1740851306,2026-06-30 02:45:00
+il_0000000177,in_0000000177,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2025-04-01,2025-05-01,14900,0,usd,paid,1743882639,2026-06-30 02:45:00
+il_0000000178,in_0000000178,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2025-05-01,2025-06-01,14900,0,usd,paid,1746203068,2026-06-30 02:45:00
+il_0000000179,in_0000000179,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2025-06-01,2025-07-01,14900,0,usd,paid,1749030937,2026-06-30 02:45:00
+il_0000000180,in_0000000180,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2025-07-01,2025-08-01,14900,0,usd,paid,1751621799,2026-06-30 02:45:00
+il_0000000181,in_0000000180,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Add-on: extra seats,recurring,2025-07-01,2025-08-01,9900,0,usd,paid,1751399226,2026-06-30 02:45:00
+il_0000000182,in_0000000181,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2025-08-01,2025-09-01,14900,0,usd,paid,1754548813,2026-06-30 02:45:00
+il_0000000183,in_0000000181,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Add-on: extra seats,recurring,2025-08-01,2025-09-01,9900,0,usd,paid,1754255110,2026-06-30 02:45:00
+il_0000000184,in_0000000182,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2025-09-01,2025-10-01,14900,0,usd,paid,1756791304,2026-06-30 02:45:00
+il_0000000185,in_0000000182,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Add-on: extra seats,recurring,2025-09-01,2025-10-01,9900,0,usd,paid,1756772788,2026-06-30 02:45:00
+il_0000000186,in_0000000183,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2025-10-01,2025-11-01,14900,0,usd,paid,1759779018,2026-06-30 02:45:00
+il_0000000187,in_0000000183,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Add-on: extra seats,recurring,2025-10-01,2025-11-01,9900,0,usd,paid,1759303125,2026-06-30 02:45:00
+il_0000000188,in_0000000184,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2025-11-01,2025-12-01,14900,0,usd,paid,1762210529,2026-06-30 02:45:00
+il_0000000189,in_0000000184,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Add-on: extra seats,recurring,2025-11-01,2025-12-01,9900,0,usd,paid,1762031699,2026-06-30 02:45:00
+il_0000000190,in_0000000185,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2025-12-01,2026-01-01,14900,0,usd,paid,1764794262,2026-06-30 02:45:00
+il_0000000191,in_0000000185,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Add-on: extra seats,recurring,2025-12-01,2026-01-01,9900,0,usd,paid,1765088827,2026-06-30 02:45:00
+il_0000000192,in_0000000186,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2026-01-01,2026-02-01,14900,0,usd,paid,1767598869,2026-06-30 02:45:00
+il_0000000193,in_0000000186,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Add-on: extra seats,recurring,2026-01-01,2026-02-01,9900,0,usd,paid,1767413043,2026-06-30 02:45:00
+il_0000000194,in_0000000187,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2026-02-01,2026-03-01,14900,0,usd,paid,1770025127,2026-06-30 02:45:00
+il_0000000195,in_0000000187,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Add-on: extra seats,recurring,2026-02-01,2026-03-01,9900,0,usd,paid,1770490698,2026-06-30 02:45:00
+il_0000000196,in_0000000188,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2026-03-01,2026-04-01,14900,0,usd,paid,1772594984,2026-06-30 02:45:00
+il_0000000197,in_0000000188,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Add-on: extra seats,recurring,2026-03-01,2026-04-01,9900,0,usd,paid,1772576717,2026-06-30 02:45:00
+il_0000000198,in_0000000189,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2026-04-01,2026-05-01,14900,0,usd,paid,1775410288,2026-06-30 02:45:00
+il_0000000199,in_0000000189,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Add-on: extra seats,recurring,2026-04-01,2026-05-01,9900,0,usd,paid,1775070176,2026-06-30 02:45:00
+il_0000000200,in_0000000190,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2026-05-01,2026-06-01,14900,0,usd,paid,1777936838,2026-06-30 02:45:00
+il_0000000201,in_0000000190,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Add-on: extra seats,recurring,2026-05-01,2026-06-01,9900,0,usd,paid,1777766714,2026-06-30 02:45:00
+il_0000000202,in_0000000191,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Growth plan,recurring,2026-06-01,2026-07-01,14900,0,usd,paid,1780771021,2026-06-30 02:45:00
+il_0000000203,in_0000000191,cus_a3,billing+cus_a3@acquiredco.example,sub_a3,Add-on: extra seats,recurring,2026-06-01,2026-07-01,9900,0,usd,paid,1780869137,2026-06-30 02:45:00
+il_0000000204,in_0000000192,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2025-01-01,2025-02-01,4900,0,usd,paid,1736041728,2026-06-30 02:45:00
+il_0000000205,in_0000000193,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2025-02-01,2025-03-01,4900,0,usd,paid,1738510421,2026-06-30 02:45:00
+il_0000000206,in_0000000194,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2025-03-01,2025-04-01,4900,0,usd,paid,1741095652,2026-06-30 02:45:00
+il_0000000207,in_0000000195,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2025-04-01,2025-05-01,4900,0,usd,paid,1743733822,2026-06-30 02:45:00
+il_0000000208,in_0000000196,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2025-05-01,2025-06-01,4900,0,usd,paid,1746354042,2026-06-30 02:45:00
+il_0000000209,in_0000000197,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2025-06-01,2025-07-01,4900,0,usd,paid,1748755286,2026-06-30 02:45:00
+il_0000000210,in_0000000198,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2025-07-01,2025-08-01,4900,0,usd,paid,1751815122,2026-06-30 02:45:00
+il_0000000211,in_0000000199,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2025-08-01,2025-09-01,4900,0,usd,paid,1754326949,2026-06-30 02:45:00
+il_0000000212,in_0000000200,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2025-08-01,2025-09-01,4900,0,usd,failed,1754043380,2026-06-30 02:45:00
+il_0000000213,in_0000000201,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2025-09-01,2025-10-01,4900,0,usd,paid,1756731332,2026-06-30 02:45:00
+il_0000000214,in_0000000202,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2025-10-01,2025-11-01,4900,0,usd,paid,1759797775,2026-06-30 02:45:00
+il_0000000215,in_0000000203,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2025-11-01,2025-12-01,4900,0,usd,paid,1762352763,2026-06-30 02:45:00
+il_0000000216,in_0000000204,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2025-12-01,2026-01-01,4900,0,usd,paid,1764692619,2026-06-30 02:45:00
+il_0000000217,in_0000000205,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2026-01-01,2026-02-01,4900,0,usd,paid,1767800428,2026-06-30 02:45:00
+il_0000000218,in_0000000206,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2026-02-01,2026-03-01,4900,0,usd,paid,1770426797,2026-06-30 02:45:00
+il_0000000219,in_0000000206,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Add-on: advanced analytics,recurring,2026-02-01,2026-03-01,7900,0,usd,paid,1770267558,2026-06-30 02:45:00
+il_0000000220,in_0000000207,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2026-03-01,2026-04-01,4900,0,usd,paid,1772663467,2026-06-30 02:45:00
+il_0000000221,in_0000000207,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Add-on: advanced analytics,recurring,2026-03-01,2026-04-01,7900,0,usd,paid,1772397531,2026-06-30 02:45:00
+il_0000000222,in_0000000208,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2026-04-01,2026-05-01,4900,0,usd,paid,1775167819,2026-06-30 02:45:00
+il_0000000223,in_0000000208,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Add-on: advanced analytics,recurring,2026-04-01,2026-05-01,7900,0,usd,paid,1775349326,2026-06-30 02:45:00
+il_0000000224,in_0000000209,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2026-05-01,2026-06-01,4900,0,usd,paid,1777622038,2026-06-30 02:45:00
+il_0000000225,in_0000000209,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Add-on: advanced analytics,recurring,2026-05-01,2026-06-01,7900,0,usd,paid,1777644461,2026-06-30 02:45:00
+il_0000000226,in_0000000210,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Starter plan,recurring,2026-06-01,2026-07-01,4900,0,usd,paid,1780806719,2026-06-30 02:45:00
+il_0000000227,in_0000000210,cus_a4,billing+cus_a4@acquiredco.example,sub_a4,Add-on: advanced analytics,recurring,2026-06-01,2026-07-01,7900,0,usd,paid,1780738365,2026-06-30 02:45:00
+il_0000000228,in_0000000211,cus_a5,billing+cus_a5@acquiredco.example,,Onboarding & setup,one_time,2025-03-01,2025-03-01,24900,0,eur,paid,1741010010,2026-06-30 02:45:00
+il_0000000229,in_0000000212,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Pro plan,recurring,2025-03-01,2025-04-01,24900,0,eur,paid,1741073375,2026-06-30 02:45:00
+il_0000000230,in_0000000213,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Pro plan,recurring,2025-04-01,2025-05-01,24900,0,eur,paid,1743595978,2026-06-30 02:45:00
+il_0000000231,in_0000000214,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Pro plan,recurring,2025-05-01,2025-06-01,24900,0,eur,paid,1746463676,2026-06-30 02:45:00
+il_0000000232,in_0000000215,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Pro plan,recurring,2025-06-01,2025-07-01,24900,0,eur,paid,1748830669,2026-06-30 02:45:00
+il_0000000233,in_0000000216,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Pro plan,recurring,2025-07-01,2025-08-01,24900,0,eur,paid,1751894519,2026-06-30 02:45:00
+il_0000000234,in_0000000217,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Pro plan,recurring,2025-08-01,2025-09-01,24900,0,eur,paid,1754583472,2026-06-30 02:45:00
+il_0000000235,in_0000000218,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Pro plan,recurring,2025-09-01,2025-10-01,24900,0,eur,paid,1756719979,2026-06-30 02:45:00
+il_0000000236,in_0000000218,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Add-on: extra seats,recurring,2025-09-01,2025-10-01,9900,0,eur,paid,1757270262,2026-06-30 02:45:00
+il_0000000237,in_0000000219,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Pro plan,recurring,2025-10-01,2025-11-01,24900,0,eur,paid,1759552114,2026-06-30 02:45:00
+il_0000000238,in_0000000219,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Add-on: extra seats,recurring,2025-10-01,2025-11-01,9900,0,eur,paid,1759576895,2026-06-30 02:45:00
+il_0000000239,in_0000000220,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Pro plan,recurring,2025-11-01,2025-12-01,24900,0,eur,paid,1762536269,2026-06-30 02:45:00
+il_0000000240,in_0000000220,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Add-on: extra seats,recurring,2025-11-01,2025-12-01,9900,0,eur,paid,1762152255,2026-06-30 02:45:00
+il_0000000241,in_0000000221,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Pro plan,recurring,2025-12-01,2026-01-01,24900,0,eur,paid,1764936894,2026-06-30 02:45:00
+il_0000000242,in_0000000221,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Add-on: extra seats,recurring,2025-12-01,2026-01-01,9900,0,eur,paid,1765112540,2026-06-30 02:45:00
+il_0000000243,in_0000000222,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Pro plan,recurring,2026-01-01,2026-02-01,24900,0,eur,paid,1767714358,2026-06-30 02:45:00
+il_0000000244,in_0000000222,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Add-on: extra seats,recurring,2026-01-01,2026-02-01,9900,0,eur,paid,1767788682,2026-06-30 02:45:00
+il_0000000245,in_0000000223,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Pro plan,recurring,2026-02-01,2026-03-01,24900,0,eur,paid,1770494971,2026-06-30 02:45:00
+il_0000000246,in_0000000223,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Add-on: extra seats,recurring,2026-02-01,2026-03-01,9900,0,eur,paid,1769920357,2026-06-30 02:45:00
+il_0000000247,in_0000000224,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Pro plan,recurring,2026-03-01,2026-04-01,24900,0,eur,paid,1772510154,2026-06-30 02:45:00
+il_0000000248,in_0000000224,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Add-on: extra seats,recurring,2026-03-01,2026-04-01,9900,0,eur,paid,1772595238,2026-06-30 02:45:00
+il_0000000249,in_0000000225,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Pro plan,recurring,2026-04-01,2026-05-01,24900,0,eur,paid,1775263569,2026-06-30 02:45:00
+il_0000000250,in_0000000225,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Add-on: extra seats,recurring,2026-04-01,2026-05-01,9900,0,eur,paid,1775333344,2026-06-30 02:45:00
+il_0000000251,in_0000000226,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Pro plan,recurring,2026-05-01,2026-06-01,24900,0,eur,paid,1777882899,2026-06-30 02:45:00
+il_0000000252,in_0000000226,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Add-on: extra seats,recurring,2026-05-01,2026-06-01,9900,0,eur,paid,1778071265,2026-06-30 02:45:00
+il_0000000253,in_0000000227,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Pro plan,recurring,2026-06-01,2026-07-01,24900,0,eur,paid,1780829683,2026-06-30 02:45:00
+il_0000000254,in_0000000227,cus_a5,billing+cus_a5@acquiredco.example,sub_a5,Add-on: extra seats,recurring,2026-06-01,2026-07-01,9900,0,eur,paid,1780853060,2026-06-30 02:45:00
+il_0000000255,in_0000000228,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2025-02-01,2025-03-01,17900,0,usd,paid,1738882608,2026-06-30 02:45:00
+il_0000000256,in_0000000229,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2025-03-01,2025-04-01,17900,0,usd,paid,1741107759,2026-06-30 02:45:00
+il_0000000257,in_0000000230,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2025-04-01,2025-05-01,17900,0,usd,paid,1743493243,2026-06-30 02:45:00
+il_0000000258,in_0000000231,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2025-04-01,2025-05-01,17900,0,usd,failed,1743666425,2026-06-30 02:45:00
+il_0000000259,in_0000000232,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2025-05-01,2025-06-01,17900,0,usd,paid,1746330520,2026-06-30 02:45:00
+il_0000000260,in_0000000233,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2025-06-01,2025-07-01,17900,0,usd,paid,1749180490,2026-06-30 02:45:00
+il_0000000261,in_0000000234,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2025-07-01,2025-08-01,17900,0,usd,paid,1751795821,2026-06-30 02:45:00
+il_0000000262,in_0000000235,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2025-08-01,2025-09-01,17900,0,usd,paid,1754045403,2026-06-30 02:45:00
+il_0000000263,in_0000000236,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2025-09-01,2025-10-01,17900,0,usd,paid,1756898607,2026-06-30 02:45:00
+il_0000000264,in_0000000237,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2025-10-01,2025-11-01,17900,0,usd,paid,1759390406,2026-06-30 02:45:00
+il_0000000265,in_0000000238,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2025-11-01,2025-12-01,17900,0,usd,paid,1762379411,2026-06-30 02:45:00
+il_0000000266,in_0000000239,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2025-12-01,2026-01-01,17900,0,usd,paid,1764651939,2026-06-30 02:45:00
+il_0000000267,in_0000000239,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Add-on: advanced analytics,recurring,2025-12-01,2026-01-01,7900,0,usd,paid,1765111183,2026-06-30 02:45:00
+il_0000000268,in_0000000240,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2026-01-01,2026-02-01,17900,0,usd,paid,1767369517,2026-06-30 02:45:00
+il_0000000269,in_0000000240,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Add-on: advanced analytics,recurring,2026-01-01,2026-02-01,7900,0,usd,paid,1767338980,2026-06-30 02:45:00
+il_0000000270,in_0000000241,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2026-02-01,2026-03-01,17900,0,usd,paid,1770128202,2026-06-30 02:45:00
+il_0000000271,in_0000000241,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Add-on: advanced analytics,recurring,2026-02-01,2026-03-01,7900,0,usd,paid,1769957838,2026-06-30 02:45:00
+il_0000000272,in_0000000242,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2026-03-01,2026-04-01,17900,0,usd,paid,1772817004,2026-06-30 02:45:00
+il_0000000273,in_0000000242,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Add-on: advanced analytics,recurring,2026-03-01,2026-04-01,7900,0,usd,paid,1772624239,2026-06-30 02:45:00
+il_0000000274,in_0000000243,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2026-04-01,2026-05-01,17900,0,usd,paid,1775483056,2026-06-30 02:45:00
+il_0000000275,in_0000000243,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Add-on: advanced analytics,recurring,2026-04-01,2026-05-01,7900,0,usd,paid,1775293944,2026-06-30 02:45:00
+il_0000000276,in_0000000244,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2026-05-01,2026-06-01,17900,0,usd,paid,1778166375,2026-06-30 02:45:00
+il_0000000277,in_0000000244,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Add-on: advanced analytics,recurring,2026-05-01,2026-06-01,7900,0,usd,paid,1777918956,2026-06-30 02:45:00
+il_0000000278,in_0000000245,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Growth plan,recurring,2026-06-01,2026-07-01,17900,0,usd,paid,1780525081,2026-06-30 02:45:00
+il_0000000279,in_0000000245,cus_b8,billing+cus_b8@acquiredco.example,sub_b8,Add-on: advanced analytics,recurring,2026-06-01,2026-07-01,7900,0,usd,paid,1780867517,2026-06-30 02:45:00
+il_0000000280,in_0000000246,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2025-01-01,2025-02-01,14900,0,usd,paid,1735757743,2026-06-30 02:45:00
+il_0000000281,in_0000000247,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2025-02-01,2025-03-01,14900,0,usd,paid,1738969438,2026-06-30 02:45:00
+il_0000000282,in_0000000248,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2025-03-01,2025-04-01,14900,0,usd,paid,1741217513,2026-06-30 02:45:00
+il_0000000283,in_0000000249,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2025-04-01,2025-05-01,14900,0,usd,paid,1743665931,2026-06-30 02:45:00
+il_0000000284,in_0000000250,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2025-05-01,2025-06-01,14900,0,usd,paid,1746258012,2026-06-30 02:45:00
+il_0000000285,in_0000000250,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Add-on: extra seats,recurring,2025-05-01,2025-06-01,9900,0,usd,paid,1746434628,2026-06-30 02:45:00
+il_0000000286,in_0000000251,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2025-06-01,2025-07-01,14900,0,usd,paid,1749246233,2026-06-30 02:45:00
+il_0000000287,in_0000000251,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Add-on: extra seats,recurring,2025-06-01,2025-07-01,9900,0,usd,paid,1748894817,2026-06-30 02:45:00
+il_0000000288,in_0000000252,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2025-07-01,2025-08-01,14900,0,usd,paid,1751832139,2026-06-30 02:45:00
+il_0000000289,in_0000000252,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Add-on: extra seats,recurring,2025-07-01,2025-08-01,9900,0,usd,paid,1751896957,2026-06-30 02:45:00
+il_0000000290,in_0000000253,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2025-08-01,2025-09-01,14900,0,usd,paid,1754262485,2026-06-30 02:45:00
+il_0000000291,in_0000000253,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Add-on: extra seats,recurring,2025-08-01,2025-09-01,9900,0,usd,paid,1754218046,2026-06-30 02:45:00
+il_0000000292,in_0000000254,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2025-09-01,2025-10-01,14900,0,usd,paid,1756793330,2026-06-30 02:45:00
+il_0000000293,in_0000000254,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Add-on: extra seats,recurring,2025-09-01,2025-10-01,9900,0,usd,paid,1757072012,2026-06-30 02:45:00
+il_0000000294,in_0000000255,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2025-10-01,2025-11-01,14900,0,usd,paid,1759468618,2026-06-30 02:45:00
+il_0000000295,in_0000000255,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Add-on: extra seats,recurring,2025-10-01,2025-11-01,9900,0,usd,paid,1759852278,2026-06-30 02:45:00
+il_0000000296,in_0000000256,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2025-11-01,2025-12-01,14900,0,usd,paid,1762426267,2026-06-30 02:45:00
+il_0000000297,in_0000000256,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Add-on: extra seats,recurring,2025-11-01,2025-12-01,9900,0,usd,paid,1762222188,2026-06-30 02:45:00
+il_0000000298,in_0000000257,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2025-12-01,2026-01-01,14900,0,usd,paid,1764712003,2026-06-30 02:45:00
+il_0000000299,in_0000000257,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Add-on: extra seats,recurring,2025-12-01,2026-01-01,9900,0,usd,paid,1764868985,2026-06-30 02:45:00
+il_0000000300,in_0000000258,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2026-01-01,2026-02-01,14900,0,usd,paid,1767787216,2026-06-30 02:45:00
+il_0000000301,in_0000000258,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Add-on: extra seats,recurring,2026-01-01,2026-02-01,9900,0,usd,paid,1767583763,2026-06-30 02:45:00
+il_0000000302,in_0000000259,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2026-02-01,2026-03-01,14900,0,usd,paid,1770421396,2026-06-30 02:45:00
+il_0000000303,in_0000000259,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Add-on: extra seats,recurring,2026-02-01,2026-03-01,9900,0,usd,paid,1770295960,2026-06-30 02:45:00
+il_0000000304,in_0000000260,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2026-03-01,2026-04-01,14900,0,usd,paid,1772509394,2026-06-30 02:45:00
+il_0000000305,in_0000000260,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Add-on: extra seats,recurring,2026-03-01,2026-04-01,9900,0,usd,paid,1772584796,2026-06-30 02:45:00
+il_0000000306,in_0000000261,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2026-04-01,2026-05-01,14900,0,usd,paid,1775386719,2026-06-30 02:45:00
+il_0000000307,in_0000000261,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Add-on: extra seats,recurring,2026-04-01,2026-05-01,9900,0,usd,paid,1775160280,2026-06-30 02:45:00
+il_0000000308,in_0000000262,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2026-05-01,2026-06-01,14900,0,usd,paid,1778165924,2026-06-30 02:45:00
+il_0000000309,in_0000000262,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Add-on: extra seats,recurring,2026-05-01,2026-06-01,9900,0,usd,paid,1777839967,2026-06-30 02:45:00
+il_0000000310,in_0000000263,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Starter plan,recurring,2026-06-01,2026-07-01,14900,0,usd,paid,1780362139,2026-06-30 02:45:00
+il_0000000311,in_0000000263,cus_c3,billing+cus_c3@acquiredco.example,sub_c3,Add-on: extra seats,recurring,2026-06-01,2026-07-01,9900,0,usd,paid,1780542375,2026-06-30 02:45:00
+il_0000000312,in_0000000264,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2025-01-01,2025-02-01,19900,0,eur,paid,1736051069,2026-06-30 02:45:00
+il_0000000313,in_0000000265,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2025-02-01,2025-03-01,19900,0,eur,paid,1738619264,2026-06-30 02:45:00
+il_0000000314,in_0000000266,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2025-03-01,2025-04-01,19900,0,eur,paid,1741181867,2026-06-30 02:45:00
+il_0000000315,in_0000000267,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2025-04-01,2025-05-01,19900,0,eur,paid,1743915386,2026-06-30 02:45:00
+il_0000000316,in_0000000268,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2025-05-01,2025-06-01,19900,0,eur,paid,1746503611,2026-06-30 02:45:00
+il_0000000317,in_0000000269,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2025-06-01,2025-07-01,19900,0,eur,paid,1749129422,2026-06-30 02:45:00
+il_0000000318,in_0000000270,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2025-07-01,2025-08-01,19900,0,eur,paid,1751800408,2026-06-30 02:45:00
+il_0000000319,in_0000000271,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2025-08-01,2025-09-01,19900,0,eur,paid,1754294063,2026-06-30 02:45:00
+il_0000000320,in_0000000271,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Add-on: advanced analytics,recurring,2025-08-01,2025-09-01,11900,0,eur,paid,1754083414,2026-06-30 02:45:00
+il_0000000321,in_0000000272,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2025-09-01,2025-10-01,19900,0,eur,paid,1757156605,2026-06-30 02:45:00
+il_0000000322,in_0000000272,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Add-on: advanced analytics,recurring,2025-09-01,2025-10-01,11900,0,eur,paid,1756879674,2026-06-30 02:45:00
+il_0000000323,in_0000000273,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2025-10-01,2025-11-01,19900,0,eur,paid,1759845942,2026-06-30 02:45:00
+il_0000000324,in_0000000273,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Add-on: advanced analytics,recurring,2025-10-01,2025-11-01,11900,0,eur,paid,1759437638,2026-06-30 02:45:00
+il_0000000325,in_0000000274,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2025-11-01,2025-12-01,19900,0,eur,paid,1761961821,2026-06-30 02:45:00
+il_0000000326,in_0000000274,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Add-on: advanced analytics,recurring,2025-11-01,2025-12-01,11900,0,eur,paid,1762059036,2026-06-30 02:45:00
+il_0000000327,in_0000000275,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2025-12-01,2026-01-01,19900,0,eur,paid,1764644028,2026-06-30 02:45:00
+il_0000000328,in_0000000275,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Add-on: advanced analytics,recurring,2025-12-01,2026-01-01,11900,0,eur,paid,1764916633,2026-06-30 02:45:00
+il_0000000329,in_0000000276,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2026-01-01,2026-02-01,19900,0,eur,paid,1767770509,2026-06-30 02:45:00
+il_0000000330,in_0000000276,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Add-on: advanced analytics,recurring,2026-01-01,2026-02-01,11900,0,eur,paid,1767380417,2026-06-30 02:45:00
+il_0000000331,in_0000000277,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2026-02-01,2026-03-01,19900,0,eur,paid,1770437314,2026-06-30 02:45:00
+il_0000000332,in_0000000277,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Add-on: advanced analytics,recurring,2026-02-01,2026-03-01,11900,0,eur,paid,1770095262,2026-06-30 02:45:00
+il_0000000333,in_0000000278,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2026-03-01,2026-04-01,19900,0,eur,paid,1772842080,2026-06-30 02:45:00
+il_0000000334,in_0000000278,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Add-on: advanced analytics,recurring,2026-03-01,2026-04-01,11900,0,eur,paid,1772523440,2026-06-30 02:45:00
+il_0000000335,in_0000000279,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2026-04-01,2026-05-01,19900,0,eur,paid,1775020563,2026-06-30 02:45:00
+il_0000000336,in_0000000279,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Add-on: advanced analytics,recurring,2026-04-01,2026-05-01,11900,0,eur,paid,1775172393,2026-06-30 02:45:00
+il_0000000337,in_0000000280,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2026-05-01,2026-06-01,19900,0,eur,paid,1777676670,2026-06-30 02:45:00
+il_0000000338,in_0000000280,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Add-on: advanced analytics,recurring,2026-05-01,2026-06-01,11900,0,eur,paid,1777894357,2026-06-30 02:45:00
+il_0000000339,in_0000000281,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Growth plan,recurring,2026-06-01,2026-07-01,19900,0,eur,paid,1780324334,2026-06-30 02:45:00
+il_0000000340,in_0000000281,cus_c8,billing+cus_c8@acquiredco.example,sub_c8,Add-on: advanced analytics,recurring,2026-06-01,2026-07-01,11900,0,eur,paid,1780624010,2026-06-30 02:45:00
+il_0000000341,in_0000000282,cus_d5,billing+cus_d5@acquiredco.example,,Onboarding & setup,one_time,2026-01-01,2026-01-01,15900,0,usd,paid,1767821599,2026-06-30 02:45:00
+il_0000000342,in_0000000283,cus_d5,billing+cus_d5@acquiredco.example,sub_d5,Growth plan,recurring,2026-01-01,2026-02-01,15900,0,usd,paid,1767556863,2026-06-30 02:45:00
+il_0000000343,in_0000000284,cus_d5,billing+cus_d5@acquiredco.example,sub_d5,Growth plan,recurring,2026-02-01,2026-03-01,15900,0,usd,paid,1770208063,2026-06-30 02:45:00
+il_0000000344,in_0000000285,cus_d5,billing+cus_d5@acquiredco.example,sub_d5,Growth plan,recurring,2026-03-01,2026-04-01,15900,0,usd,paid,1772373897,2026-06-30 02:45:00
+il_0000000345,in_0000000286,cus_d5,billing+cus_d5@acquiredco.example,sub_d5,Growth plan,recurring,2026-04-01,2026-05-01,15900,0,usd,paid,1775039889,2026-06-30 02:45:00
+il_0000000346,in_0000000286,cus_d5,billing+cus_d5@acquiredco.example,sub_d5,Add-on: extra seats,recurring,2026-04-01,2026-05-01,7900,0,usd,paid,1775017059,2026-06-30 02:45:00
+il_0000000347,in_0000000287,cus_d5,billing+cus_d5@acquiredco.example,sub_d5,Growth plan,recurring,2026-05-01,2026-06-01,15900,0,usd,paid,1778092545,2026-06-30 02:45:00
+il_0000000348,in_0000000287,cus_d5,billing+cus_d5@acquiredco.example,sub_d5,Add-on: extra seats,recurring,2026-05-01,2026-06-01,7900,0,usd,paid,1777811913,2026-06-30 02:45:00
+il_0000000349,in_0000000288,cus_d5,billing+cus_d5@acquiredco.example,sub_d5,Growth plan,recurring,2026-06-01,2026-07-01,15900,0,usd,paid,1780497158,2026-06-30 02:45:00
+il_0000000350,in_0000000288,cus_d5,billing+cus_d5@acquiredco.example,sub_d5,Add-on: extra seats,recurring,2026-06-01,2026-07-01,7900,0,usd,paid,1780545044,2026-06-30 02:45:00
+il_0000000351,in_0000000289,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2025-01-01,2025-02-01,29900,0,usd,paid,1735764116,2026-06-30 02:45:00
+il_0000000352,in_0000000289,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Add-on: extra seats,recurring,2025-01-01,2025-02-01,9900,0,usd,paid,1736272015,2026-06-30 02:45:00
+il_0000000353,in_0000000290,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2025-02-01,2025-03-01,29900,0,usd,paid,1738502936,2026-06-30 02:45:00
+il_0000000354,in_0000000290,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Add-on: extra seats,recurring,2025-02-01,2025-03-01,9900,0,usd,paid,1738502512,2026-06-30 02:45:00
+il_0000000355,in_0000000291,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2025-03-01,2025-04-01,29900,0,usd,paid,1741091206,2026-06-30 02:45:00
+il_0000000356,in_0000000291,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Add-on: extra seats,recurring,2025-03-01,2025-04-01,9900,0,usd,paid,1740824840,2026-06-30 02:45:00
+il_0000000357,in_0000000292,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2025-04-01,2025-05-01,29900,0,usd,paid,1743927789,2026-06-30 02:45:00
+il_0000000358,in_0000000292,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Add-on: extra seats,recurring,2025-04-01,2025-05-01,9900,0,usd,paid,1743951845,2026-06-30 02:45:00
+il_0000000359,in_0000000293,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2025-05-01,2025-06-01,29900,0,usd,paid,1746583527,2026-06-30 02:45:00
+il_0000000360,in_0000000293,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Add-on: extra seats,recurring,2025-05-01,2025-06-01,9900,0,usd,paid,1746143243,2026-06-30 02:45:00
+il_0000000361,in_0000000294,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2025-06-01,2025-07-01,29900,0,usd,paid,1749270903,2026-06-30 02:45:00
+il_0000000362,in_0000000294,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Add-on: extra seats,recurring,2025-06-01,2025-07-01,9900,0,usd,paid,1749144921,2026-06-30 02:45:00
+il_0000000363,in_0000000295,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2025-07-01,2025-08-01,29900,0,usd,paid,1751772382,2026-06-30 02:45:00
+il_0000000364,in_0000000295,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Add-on: extra seats,recurring,2025-07-01,2025-08-01,9900,0,usd,paid,1751924907,2026-06-30 02:45:00
+il_0000000365,in_0000000296,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2025-08-01,2025-09-01,29900,0,usd,paid,1754607798,2026-06-30 02:45:00
+il_0000000366,in_0000000297,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2025-09-01,2025-10-01,29900,0,usd,paid,1757064126,2026-06-30 02:45:00
+il_0000000367,in_0000000298,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2025-10-01,2025-11-01,29900,0,usd,paid,1759680789,2026-06-30 02:45:00
+il_0000000368,in_0000000299,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2025-11-01,2025-12-01,29900,29900,usd,paid,1762442094,2026-06-30 02:45:00
+il_0000000369,in_0000000300,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2025-12-01,2026-01-01,29900,0,usd,paid,1764590075,2026-06-30 02:45:00
+il_0000000370,in_0000000301,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2026-01-01,2026-02-01,29900,0,usd,paid,1767412097,2026-06-30 02:45:00
+il_0000000371,in_0000000302,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2026-02-01,2026-03-01,29900,0,usd,paid,1770277887,2026-06-30 02:45:00
+il_0000000372,in_0000000303,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2026-03-01,2026-04-01,29900,0,usd,paid,1772905792,2026-06-30 02:45:00
+il_0000000373,in_0000000304,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2026-04-01,2026-05-01,29900,0,usd,paid,1775418221,2026-06-30 02:45:00
+il_0000000374,in_0000000305,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2026-05-01,2026-06-01,29900,0,usd,paid,1777941539,2026-06-30 02:45:00
+il_0000000375,in_0000000306,cus_a6,billing+cus_a6@acquiredco.example,sub_a6,Pro plan,recurring,2026-06-01,2026-07-01,29900,0,usd,paid,1780784221,2026-06-30 02:45:00
+il_0000000376,in_0000000307,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Pro plan,recurring,2025-01-01,2025-02-01,24900,0,gbp,paid,1735807488,2026-06-30 02:45:00
+il_0000000377,in_0000000308,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Pro plan,recurring,2025-02-01,2025-03-01,24900,0,gbp,paid,1738578120,2026-06-30 02:45:00
+il_0000000378,in_0000000309,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Pro plan,recurring,2025-03-01,2025-04-01,24900,0,gbp,paid,1740890202,2026-06-30 02:45:00
+il_0000000379,in_0000000310,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Pro plan,recurring,2025-04-01,2025-05-01,24900,0,gbp,paid,1743732587,2026-06-30 02:45:00
+il_0000000380,in_0000000311,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Pro plan,recurring,2025-05-01,2025-06-01,24900,0,gbp,paid,1746489947,2026-06-30 02:45:00
+il_0000000381,in_0000000312,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Pro plan,recurring,2025-06-01,2025-07-01,24900,0,gbp,paid,1749104666,2026-06-30 02:45:00
+il_0000000382,in_0000000313,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Pro plan,recurring,2025-07-01,2025-08-01,24900,0,gbp,paid,1751623823,2026-06-30 02:45:00
+il_0000000383,in_0000000314,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Pro plan,recurring,2025-08-01,2025-09-01,24900,0,gbp,paid,1754263249,2026-06-30 02:45:00
+il_0000000384,in_0000000315,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Pro plan,recurring,2025-09-01,2025-10-01,24900,0,gbp,paid,1757099156,2026-06-30 02:45:00
+il_0000000385,in_0000000316,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Pro plan,recurring,2025-10-01,2025-11-01,24900,0,gbp,paid,1759291848,2026-06-30 02:45:00
+il_0000000386,in_0000000317,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Pro plan,recurring,2025-11-01,2025-12-01,24900,0,gbp,paid,1762306985,2026-06-30 02:45:00
+il_0000000387,in_0000000318,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Pro plan,recurring,2025-12-01,2026-01-01,24900,0,gbp,paid,1764772947,2026-06-30 02:45:00
+il_0000000388,in_0000000319,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Pro plan,recurring,2026-01-01,2026-02-01,24900,0,gbp,paid,1767554906,2026-06-30 02:45:00
+il_0000000389,in_0000000320,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Pro plan,recurring,2026-02-01,2026-03-01,24900,0,gbp,paid,1770101312,2026-06-30 02:45:00
+il_0000000390,in_0000000321,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Growth plan,recurring,2026-03-01,2026-04-01,14900,0,gbp,paid,1772364427,2026-06-30 02:45:00
+il_0000000391,in_0000000322,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Growth plan,recurring,2026-04-01,2026-05-01,14900,0,gbp,paid,1775252617,2026-06-30 02:45:00
+il_0000000392,in_0000000323,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Growth plan,recurring,2026-05-01,2026-06-01,14900,0,gbp,paid,1777912939,2026-06-30 02:45:00
+il_0000000393,in_0000000324,cus_a7,billing+cus_a7@acquiredco.example,sub_a7,Growth plan,recurring,2026-06-01,2026-07-01,14900,0,gbp,paid,1780298738,2026-06-30 02:45:00
+il_0000000394,in_0000000325,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2025-01-01,2025-02-01,25900,0,usd,paid,1735690399,2026-06-30 02:45:00
+il_0000000395,in_0000000325,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Add-on: extra seats,recurring,2025-01-01,2025-02-01,9100,0,usd,paid,1735793296,2026-06-30 02:45:00
+il_0000000396,in_0000000326,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2025-02-01,2025-03-01,25900,0,usd,paid,1738577220,2026-06-30 02:45:00
+il_0000000397,in_0000000326,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Add-on: extra seats,recurring,2025-02-01,2025-03-01,9100,0,usd,paid,1738711631,2026-06-30 02:45:00
+il_0000000398,in_0000000327,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2025-03-01,2025-04-01,25900,0,usd,paid,1740918885,2026-06-30 02:45:00
+il_0000000399,in_0000000327,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Add-on: extra seats,recurring,2025-03-01,2025-04-01,9100,0,usd,paid,1740933353,2026-06-30 02:45:00
+il_0000000400,in_0000000328,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2025-04-01,2025-05-01,25900,0,usd,paid,1743937465,2026-06-30 02:45:00
+il_0000000401,in_0000000328,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Add-on: extra seats,recurring,2025-04-01,2025-05-01,9100,0,usd,paid,1744066947,2026-06-30 02:45:00
+il_0000000402,in_0000000329,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2025-05-01,2025-06-01,25900,0,usd,paid,1746111484,2026-06-30 02:45:00
+il_0000000403,in_0000000329,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Add-on: extra seats,recurring,2025-05-01,2025-06-01,9100,0,usd,paid,1746614187,2026-06-30 02:45:00
+il_0000000404,in_0000000330,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2025-06-01,2025-07-01,25900,0,usd,paid,1749127540,2026-06-30 02:45:00
+il_0000000405,in_0000000330,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Add-on: extra seats,recurring,2025-06-01,2025-07-01,9100,0,usd,paid,1749028045,2026-06-30 02:45:00
+il_0000000406,in_0000000331,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2025-07-01,2025-08-01,25900,0,usd,paid,1751364651,2026-06-30 02:45:00
+il_0000000407,in_0000000331,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Add-on: extra seats,recurring,2025-07-01,2025-08-01,9100,0,usd,paid,1751727224,2026-06-30 02:45:00
+il_0000000408,in_0000000332,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2025-08-01,2025-09-01,25900,0,usd,paid,1754188074,2026-06-30 02:45:00
+il_0000000409,in_0000000332,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Add-on: extra seats,recurring,2025-08-01,2025-09-01,9100,0,usd,paid,1754033257,2026-06-30 02:45:00
+il_0000000410,in_0000000333,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2025-09-01,2025-10-01,25900,0,usd,paid,1757001925,2026-06-30 02:45:00
+il_0000000411,in_0000000333,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Add-on: extra seats,recurring,2025-09-01,2025-10-01,9100,0,usd,paid,1757238441,2026-06-30 02:45:00
+il_0000000412,in_0000000334,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2025-10-01,2025-11-01,25900,0,usd,paid,1759402150,2026-06-30 02:45:00
+il_0000000413,in_0000000335,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2025-11-01,2025-12-01,25900,0,usd,paid,1762015207,2026-06-30 02:45:00
+il_0000000414,in_0000000336,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2025-11-01,2025-12-01,25900,0,usd,failed,1762359177,2026-06-30 02:45:00
+il_0000000415,in_0000000337,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2025-12-01,2026-01-01,25900,0,usd,paid,1765106566,2026-06-30 02:45:00
+il_0000000416,in_0000000338,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2026-01-01,2026-02-01,25900,0,usd,paid,1767819129,2026-06-30 02:45:00
+il_0000000417,in_0000000339,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2026-02-01,2026-03-01,25900,0,usd,paid,1770001756,2026-06-30 02:45:00
+il_0000000418,in_0000000340,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2026-03-01,2026-04-01,25900,0,usd,paid,1772429889,2026-06-30 02:45:00
+il_0000000419,in_0000000341,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2026-04-01,2026-05-01,25900,0,usd,paid,1775592251,2026-06-30 02:45:00
+il_0000000420,in_0000000342,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2026-05-01,2026-06-01,25900,0,usd,paid,1778185889,2026-06-30 02:45:00
+il_0000000421,in_0000000343,cus_d1,billing+cus_d1@acquiredco.example,sub_d1,Pro plan,recurring,2026-06-01,2026-07-01,25900,0,usd,paid,1780858117,2026-06-30 02:45:00
+il_0000000422,in_0000000344,cus_a8,billing+cus_a8@acquiredco.example,sub_a8,Growth plan,recurring,2025-01-01,2025-02-01,19900,0,usd,paid,1736027996,2026-06-30 02:45:00
+il_0000000423,in_0000000345,cus_a8,billing+cus_a8@acquiredco.example,sub_a8,Growth plan,recurring,2025-02-01,2025-03-01,19900,0,usd,paid,1738788039,2026-06-30 02:45:00
+il_0000000424,in_0000000346,cus_a8,billing+cus_a8@acquiredco.example,sub_a8,Growth plan,recurring,2025-03-01,2025-04-01,19900,0,usd,paid,1741033209,2026-06-30 02:45:00
+il_0000000425,in_0000000347,cus_a8,billing+cus_a8@acquiredco.example,sub_a8,Growth plan,recurring,2025-04-01,2025-05-01,19900,0,usd,paid,1743733828,2026-06-30 02:45:00
+il_0000000426,in_0000000348,cus_a8,billing+cus_a8@acquiredco.example,sub_a8,Growth plan,recurring,2025-05-01,2025-06-01,19900,0,usd,paid,1746525017,2026-06-30 02:45:00
+il_0000000427,in_0000000349,cus_a9,billing+cus_a9@acquiredco.example,,Onboarding & setup,one_time,2025-01-01,2025-01-01,7900,0,usd,paid,1736040152,2026-06-30 02:45:00
+il_0000000428,in_0000000350,cus_a9,billing+cus_a9@acquiredco.example,sub_a9,Starter plan,recurring,2025-01-01,2025-02-01,7900,0,usd,paid,1735723768,2026-06-30 02:45:00
+il_0000000429,in_0000000351,cus_a9,billing+cus_a9@acquiredco.example,sub_a9,Starter plan,recurring,2025-02-01,2025-03-01,7900,0,usd,paid,1738373033,2026-06-30 02:45:00
+il_0000000430,in_0000000352,cus_a9,billing+cus_a9@acquiredco.example,sub_a9,Starter plan,recurring,2025-03-01,2025-04-01,7900,0,usd,paid,1740969715,2026-06-30 02:45:00
+il_0000000431,in_0000000353,cus_a9,billing+cus_a9@acquiredco.example,sub_a9,Starter plan,recurring,2025-04-01,2025-05-01,7900,0,usd,paid,1743993578,2026-06-30 02:45:00
+il_0000000432,in_0000000354,cus_a9,billing+cus_a9@acquiredco.example,sub_a9,Starter plan,recurring,2025-05-01,2025-06-01,7900,0,usd,paid,1746448177,2026-06-30 02:45:00
+il_0000000433,in_0000000355,cus_a9,billing+cus_a9@acquiredco.example,sub_a9,Starter plan,recurring,2025-06-01,2025-07-01,7900,0,usd,paid,1749167822,2026-06-30 02:45:00
+il_0000000434,in_0000000356,cus_a9,billing+cus_a9@acquiredco.example,sub_a9,Starter plan,recurring,2025-07-01,2025-08-01,7900,0,usd,paid,1751654472,2026-06-30 02:45:00
+il_0000000435,in_0000000357,cus_a9,billing+cus_a9@acquiredco.example,sub_a9,Starter plan,recurring,2025-08-01,2025-09-01,7900,0,usd,paid,1754249432,2026-06-30 02:45:00
+il_0000000436,in_0000000358,cus_a9,billing+cus_a9@acquiredco.example,sub_a9,Starter plan,recurring,2025-09-01,2025-10-01,7900,0,usd,paid,1756776486,2026-06-30 02:45:00
+il_0000000437,in_0000000359,cus_b1,billing+cus_b1@acquiredco.example,sub_b1,Pro plan,recurring,2025-01-01,2025-02-01,29900,0,eur,paid,1736246705,2026-06-30 02:45:00
+il_0000000438,in_0000000360,cus_b1,billing+cus_b1@acquiredco.example,sub_b1,Pro plan,recurring,2025-02-01,2025-03-01,29900,0,eur,paid,1738786262,2026-06-30 02:45:00
+il_0000000439,in_0000000361,cus_b1,billing+cus_b1@acquiredco.example,sub_b1,Pro plan,recurring,2025-03-01,2025-04-01,29900,0,eur,paid,1740954508,2026-06-30 02:45:00
+il_0000000440,in_0000000362,cus_b1,billing+cus_b1@acquiredco.example,sub_b1,Pro plan,recurring,2025-04-01,2025-05-01,29900,0,eur,paid,1743871150,2026-06-30 02:45:00
+il_0000000441,in_0000000363,cus_b1,billing+cus_b1@acquiredco.example,sub_b1,Pro plan,recurring,2025-05-01,2025-06-01,29900,0,eur,paid,1746273498,2026-06-30 02:45:00
+il_0000000442,in_0000000364,cus_b1,billing+cus_b1@acquiredco.example,sub_b1,Pro plan,recurring,2025-06-01,2025-07-01,29900,0,eur,paid,1749044961,2026-06-30 02:45:00
+il_0000000443,in_0000000365,cus_b1,billing+cus_b1@acquiredco.example,sub_b1,Pro plan,recurring,2025-07-01,2025-08-01,29900,0,eur,paid,1751828630,2026-06-30 02:45:00
+il_0000000444,in_0000000366,cus_b1,billing+cus_b1@acquiredco.example,sub_b1,Pro plan,recurring,2025-08-01,2025-09-01,29900,0,eur,paid,1754511664,2026-06-30 02:45:00
+il_0000000445,in_0000000367,cus_b1,billing+cus_b1@acquiredco.example,sub_b1,Pro plan,recurring,2025-09-01,2025-10-01,29900,0,eur,paid,1756870543,2026-06-30 02:45:00
+il_0000000446,in_0000000368,cus_b1,billing+cus_b1@acquiredco.example,sub_b1,Pro plan,recurring,2025-10-01,2025-11-01,29900,0,eur,paid,1759569406,2026-06-30 02:45:00
+il_0000000447,in_0000000369,cus_b1,billing+cus_b1@acquiredco.example,sub_b1,Pro plan,recurring,2025-11-01,2025-12-01,29900,0,eur,paid,1762552718,2026-06-30 02:45:00
+il_0000000448,in_0000000370,cus_b1,billing+cus_b1@acquiredco.example,sub_b1,Pro plan,recurring,2025-12-01,2026-01-01,29900,0,eur,paid,1765081265,2026-06-30 02:45:00
+il_0000000449,in_0000000371,cus_b1,billing+cus_b1@acquiredco.example,sub_b1,Pro plan,recurring,2026-01-01,2026-02-01,29900,0,eur,paid,1767647398,2026-06-30 02:45:00
+il_0000000450,in_0000000372,cus_b1,billing+cus_b1@acquiredco.example,sub_b1,Pro plan,recurring,2026-02-01,2026-03-01,29900,0,eur,paid,1770111704,2026-06-30 02:45:00
+il_0000000451,in_0000000373,cus_b1,billing+cus_b1@acquiredco.example,sub_b1,Pro plan,recurring,2026-03-01,2026-04-01,29900,0,eur,paid,1772798918,2026-06-30 02:45:00
+il_0000000452,in_0000000374,cus_b2,billing+cus_b2@acquiredco.example,sub_b2,Growth plan,recurring,2025-02-01,2025-03-01,12900,0,usd,paid,1738808375,2026-06-30 02:45:00
+il_0000000453,in_0000000375,cus_b2,billing+cus_b2@acquiredco.example,sub_b2,Growth plan,recurring,2025-03-01,2025-04-01,12900,0,usd,paid,1741121421,2026-06-30 02:45:00
+il_0000000454,in_0000000376,cus_b2,billing+cus_b2@acquiredco.example,sub_b2,Growth plan,recurring,2025-04-01,2025-05-01,12900,0,usd,paid,1744000964,2026-06-30 02:45:00
+il_0000000455,in_0000000377,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Pro plan,recurring,2025-01-01,2025-02-01,22900,0,usd,paid,1736293438,2026-06-30 02:45:00
+il_0000000456,in_0000000377,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Add-on: extra seats,recurring,2025-01-01,2025-02-01,9900,0,usd,paid,1736044902,2026-06-30 02:45:00
+il_0000000457,in_0000000378,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Pro plan,recurring,2025-02-01,2025-03-01,22900,0,usd,paid,1738686181,2026-06-30 02:45:00
+il_0000000458,in_0000000378,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Add-on: extra seats,recurring,2025-02-01,2025-03-01,9900,0,usd,paid,1738573873,2026-06-30 02:45:00
+il_0000000459,in_0000000379,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Pro plan,recurring,2025-03-01,2025-04-01,22900,0,usd,paid,1741014734,2026-06-30 02:45:00
+il_0000000460,in_0000000379,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Add-on: extra seats,recurring,2025-03-01,2025-04-01,9900,0,usd,paid,1740888258,2026-06-30 02:45:00
+il_0000000461,in_0000000380,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Pro plan,recurring,2025-04-01,2025-05-01,22900,0,usd,paid,1743996769,2026-06-30 02:45:00
+il_0000000462,in_0000000380,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Add-on: extra seats,recurring,2025-04-01,2025-05-01,9900,0,usd,paid,1743897393,2026-06-30 02:45:00
+il_0000000463,in_0000000381,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Pro plan,recurring,2025-05-01,2025-06-01,22900,0,usd,paid,1746134516,2026-06-30 02:45:00
+il_0000000464,in_0000000381,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Add-on: extra seats,recurring,2025-05-01,2025-06-01,9900,0,usd,paid,1746644918,2026-06-30 02:45:00
+il_0000000465,in_0000000382,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Pro plan,recurring,2025-06-01,2025-07-01,22900,0,usd,paid,1749010211,2026-06-30 02:45:00
+il_0000000466,in_0000000382,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Add-on: extra seats,recurring,2025-06-01,2025-07-01,9900,0,usd,paid,1749336579,2026-06-30 02:45:00
+il_0000000467,in_0000000383,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Pro plan,recurring,2025-07-01,2025-08-01,22900,0,usd,paid,1751867188,2026-06-30 02:45:00
+il_0000000468,in_0000000384,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Pro plan,recurring,2025-08-01,2025-09-01,22900,0,usd,paid,1754054623,2026-06-30 02:45:00
+il_0000000469,in_0000000385,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Pro plan,recurring,2025-09-01,2025-10-01,22900,0,usd,paid,1757143719,2026-06-30 02:45:00
+il_0000000470,in_0000000386,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Pro plan,recurring,2025-10-01,2025-11-01,22900,0,usd,paid,1759535428,2026-06-30 02:45:00
+il_0000000471,in_0000000387,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Pro plan,recurring,2025-11-01,2025-12-01,22900,0,usd,paid,1762103719,2026-06-30 02:45:00
+il_0000000472,in_0000000388,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Pro plan,recurring,2025-12-01,2026-01-01,22900,0,usd,paid,1765123073,2026-06-30 02:45:00
+il_0000000473,in_0000000389,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Pro plan,recurring,2026-01-01,2026-02-01,22900,0,usd,paid,1767354216,2026-06-30 02:45:00
+il_0000000474,in_0000000390,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Pro plan,recurring,2026-02-01,2026-03-01,22900,0,usd,paid,1770216558,2026-06-30 02:45:00
+il_0000000475,in_0000000391,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Pro plan,recurring,2026-03-01,2026-04-01,22900,0,usd,paid,1772886753,2026-06-30 02:45:00
+il_0000000476,in_0000000392,cus_b9,billing+cus_b9@acquiredco.example,sub_b9,Pro plan,recurring,2026-04-01,2026-05-01,22900,0,usd,paid,1775281932,2026-06-30 02:45:00
+il_0000000477,in_0000000393,cus_c4,billing+cus_c4@acquiredco.example,,Onboarding & setup,one_time,2025-03-01,2025-03-01,33900,0,usd,paid,1741374535,2026-06-30 02:45:00
+il_0000000478,in_0000000394,cus_c4,billing+cus_c4@acquiredco.example,sub_c4,Pro plan,recurring,2025-03-01,2025-04-01,33900,0,usd,paid,1740966090,2026-06-30 02:45:00
+il_0000000479,in_0000000395,cus_c4,billing+cus_c4@acquiredco.example,sub_c4,Pro plan,recurring,2025-04-01,2025-05-01,33900,0,usd,paid,1744025759,2026-06-30 02:45:00
+il_0000000480,in_0000000396,cus_c4,billing+cus_c4@acquiredco.example,sub_c4,Pro plan,recurring,2025-05-01,2025-06-01,33900,0,usd,paid,1746140073,2026-06-30 02:45:00
+il_0000000481,in_0000000397,cus_c4,billing+cus_c4@acquiredco.example,sub_c4,Pro plan,recurring,2025-06-01,2025-07-01,33900,0,usd,paid,1749266285,2026-06-30 02:45:00
+il_0000000482,in_0000000398,cus_c4,billing+cus_c4@acquiredco.example,sub_c4,Pro plan,recurring,2025-07-01,2025-08-01,33900,0,usd,paid,1751865448,2026-06-30 02:45:00
+il_0000000483,in_0000000399,cus_c4,billing+cus_c4@acquiredco.example,sub_c4,Pro plan,recurring,2025-08-01,2025-09-01,33900,0,usd,paid,1754369607,2026-06-30 02:45:00
+il_0000000484,in_0000000400,cus_c4,billing+cus_c4@acquiredco.example,sub_c4,Pro plan,recurring,2025-09-01,2025-10-01,33900,0,usd,paid,1756713148,2026-06-30 02:45:00
+il_0000000485,in_0000000401,cus_c4,billing+cus_c4@acquiredco.example,sub_c4,Pro plan,recurring,2025-10-01,2025-11-01,33900,0,usd,paid,1759451163,2026-06-30 02:45:00
+il_0000000486,in_0000000402,cus_c4,billing+cus_c4@acquiredco.example,sub_c4,Pro plan,recurring,2025-11-01,2025-12-01,33900,0,usd,paid,1762273395,2026-06-30 02:45:00
+il_0000000487,in_0000000403,cus_c4,billing+cus_c4@acquiredco.example,sub_c4,Pro plan,recurring,2025-12-01,2026-01-01,33900,0,usd,paid,1764814994,2026-06-30 02:45:00
+il_0000000488,in_0000000404,cus_c4,billing+cus_c4@acquiredco.example,sub_c4,Pro plan,recurring,2026-01-01,2026-02-01,33900,0,usd,paid,1767265146,2026-06-30 02:45:00
+il_0000000489,in_0000000405,cus_d3,billing+cus_d3@acquiredco.example,,Onboarding & setup,one_time,2025-01-01,2025-01-01,18900,0,eur,paid,1736289681,2026-06-30 02:45:00
+il_0000000490,in_0000000406,cus_d3,billing+cus_d3@acquiredco.example,sub_d3,Growth plan,recurring,2025-01-01,2025-02-01,18900,0,eur,paid,1736222882,2026-06-30 02:45:00
+il_0000000491,in_0000000407,cus_d3,billing+cus_d3@acquiredco.example,sub_d3,Growth plan,recurring,2025-02-01,2025-03-01,18900,0,eur,paid,1738597493,2026-06-30 02:45:00
+il_0000000492,in_0000000408,cus_d3,billing+cus_d3@acquiredco.example,sub_d3,Growth plan,recurring,2025-03-01,2025-04-01,18900,0,eur,paid,1740954628,2026-06-30 02:45:00
+il_0000000493,in_0000000409,cus_d3,billing+cus_d3@acquiredco.example,sub_d3,Growth plan,recurring,2025-04-01,2025-05-01,18900,0,eur,paid,1743814625,2026-06-30 02:45:00
+il_0000000494,in_0000000410,cus_d3,billing+cus_d3@acquiredco.example,sub_d3,Growth plan,recurring,2025-05-01,2025-06-01,18900,0,eur,paid,1746087233,2026-06-30 02:45:00
+il_0000000495,in_0000000411,cus_d3,billing+cus_d3@acquiredco.example,sub_d3,Growth plan,recurring,2025-06-01,2025-07-01,18900,0,eur,paid,1748886398,2026-06-30 02:45:00
+il_0000000496,in_0000000412,cus_d3,billing+cus_d3@acquiredco.example,sub_d3,Growth plan,recurring,2025-07-01,2025-08-01,18900,0,eur,paid,1751720869,2026-06-30 02:45:00
+il_0000000497,in_0000000413,cus_d3,billing+cus_d3@acquiredco.example,sub_d3,Growth plan,recurring,2025-08-01,2025-09-01,18900,0,eur,paid,1754205547,2026-06-30 02:45:00
+il_0000000498,in_0000000414,cus_d3,billing+cus_d3@acquiredco.example,sub_d3,Growth plan,recurring,2025-09-01,2025-10-01,18900,0,eur,paid,1756711600,2026-06-30 02:45:00
+il_0000000499,in_0000000415,cus_d3,billing+cus_d3@acquiredco.example,sub_d3,Growth plan,recurring,2025-10-01,2025-11-01,18900,0,eur,paid,1759865344,2026-06-30 02:45:00
+il_0000000500,in_0000000416,cus_d3,billing+cus_d3@acquiredco.example,sub_d3,Growth plan,recurring,2025-11-01,2025-12-01,18900,0,eur,paid,1762011514,2026-06-30 02:45:00
+il_0000000501,in_0000000417,cus_d3,billing+cus_d3@acquiredco.example,sub_d3,Growth plan,recurring,2025-12-01,2026-01-01,18900,0,eur,paid,1764621156,2026-06-30 02:45:00
+il_0000000502,in_0000000418,cus_b3,billing+cus_b3@acquiredco.example,,Onboarding & setup,one_time,2026-01-01,2026-01-01,34900,0,usd,paid,1767391758,2026-06-30 02:45:00
+il_0000000503,in_0000000419,cus_b3,billing+cus_b3@acquiredco.example,sub_b3,Scale plan,recurring,2026-01-01,2026-02-01,34900,0,usd,paid,1767487162,2026-06-30 02:45:00
+il_0000000504,in_0000000420,cus_b3,billing+cus_b3@acquiredco.example,sub_b3,Scale plan,recurring,2026-02-01,2026-03-01,34900,0,usd,paid,1770056771,2026-06-30 02:45:00
+il_0000000505,in_0000000421,cus_b3,billing+cus_b3@acquiredco.example,sub_b3,Scale plan,recurring,2026-03-01,2026-04-01,34900,0,usd,paid,1772831133,2026-06-30 02:45:00
+il_0000000506,in_0000000422,cus_b3,billing+cus_b3@acquiredco.example,sub_b3,Scale plan,recurring,2026-04-01,2026-05-01,34900,0,usd,paid,1775183614,2026-06-30 02:45:00
+il_0000000507,in_0000000423,cus_b3,billing+cus_b3@acquiredco.example,sub_b3,Scale plan,recurring,2026-05-01,2026-06-01,34900,0,usd,paid,1777998901,2026-06-30 02:45:00
+il_0000000508,in_0000000424,cus_b3,billing+cus_b3@acquiredco.example,sub_b3,Scale plan,recurring,2026-06-01,2026-07-01,34900,0,usd,paid,1780585360,2026-06-30 02:45:00
+il_0000000509,in_0000000425,cus_b4,billing+cus_b4@acquiredco.example,sub_b4,Growth plan,recurring,2026-03-01,2026-04-01,19900,0,usd,paid,1772623007,2026-06-30 02:45:00
+il_0000000510,in_0000000426,cus_b4,billing+cus_b4@acquiredco.example,sub_b4,Growth plan,recurring,2026-04-01,2026-05-01,19900,0,usd,paid,1775044204,2026-06-30 02:45:00
+il_0000000511,in_0000000427,cus_b4,billing+cus_b4@acquiredco.example,sub_b4,Growth plan,recurring,2026-05-01,2026-06-01,19900,0,usd,paid,1777794402,2026-06-30 02:45:00
+il_0000000512,in_0000000428,cus_b4,billing+cus_b4@acquiredco.example,sub_b4,Growth plan,recurring,2026-06-01,2026-07-01,19900,0,usd,paid,1780717777,2026-06-30 02:45:00
+il_0000000513,in_0000000429,cus_b5,billing+cus_b5@acquiredco.example,sub_b5,Pro plan,recurring,2026-05-01,2026-06-01,25900,0,gbp,paid,1778062082,2026-06-30 02:45:00
+il_0000000514,in_0000000430,cus_b5,billing+cus_b5@acquiredco.example,sub_b5,Pro plan,recurring,2026-06-01,2026-07-01,25900,0,gbp,paid,1780507312,2026-06-30 02:45:00
+il_0000000515,in_0000000431,cus_c6,billing+cus_c6@acquiredco.example,,Onboarding & setup,one_time,2025-12-01,2025-12-01,14900,0,usd,paid,1765000429,2026-06-30 02:45:00
+il_0000000516,in_0000000432,cus_c6,billing+cus_c6@acquiredco.example,sub_c6,Growth plan,recurring,2025-12-01,2026-01-01,14900,0,usd,paid,1765032270,2026-06-30 02:45:00
+il_0000000517,in_0000000433,cus_c6,billing+cus_c6@acquiredco.example,sub_c6,Growth plan,recurring,2026-01-01,2026-02-01,14900,0,usd,paid,1767678668,2026-06-30 02:45:00
+il_0000000518,in_0000000434,cus_c6,billing+cus_c6@acquiredco.example,sub_c6,Growth plan,recurring,2026-02-01,2026-03-01,14900,0,usd,paid,1769986169,2026-06-30 02:45:00
+il_0000000519,in_0000000435,cus_c6,billing+cus_c6@acquiredco.example,sub_c6,Growth plan,recurring,2026-03-01,2026-04-01,14900,0,usd,paid,1772356322,2026-06-30 02:45:00
+il_0000000520,in_0000000436,cus_c6,billing+cus_c6@acquiredco.example,sub_c6,Growth plan,recurring,2026-04-01,2026-05-01,14900,0,usd,paid,1775544962,2026-06-30 02:45:00
+il_0000000521,in_0000000437,cus_c6,billing+cus_c6@acquiredco.example,sub_c6,Growth plan,recurring,2026-05-01,2026-06-01,14900,0,usd,paid,1777800745,2026-06-30 02:45:00
+il_0000000522,in_0000000438,cus_c6,billing+cus_c6@acquiredco.example,sub_c6,Growth plan,recurring,2026-06-01,2026-07-01,14900,0,usd,paid,1780853416,2026-06-30 02:45:00
+il_0000000523,in_0000000439,cus_d2,billing+cus_d2@acquiredco.example,sub_d2,Scale plan,recurring,2026-04-01,2026-05-01,32900,0,usd,paid,1775074338,2026-06-30 02:45:00
+il_0000000524,in_0000000440,cus_d2,billing+cus_d2@acquiredco.example,sub_d2,Scale plan,recurring,2026-05-01,2026-06-01,32900,0,usd,paid,1777773341,2026-06-30 02:45:00
+il_0000000525,in_0000000441,cus_d2,billing+cus_d2@acquiredco.example,sub_d2,Scale plan,recurring,2026-06-01,2026-07-01,32900,0,usd,paid,1780474071,2026-06-30 02:45:00

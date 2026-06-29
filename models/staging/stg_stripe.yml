@@ -1,0 +1,80 @@
+version: 2
+
+models:
+  - name: stg_stripe
+    description: >
+      Cleaned Stripe invoice line items, one row per line item. This is where
+      recurring revenue lives in Stripe: each line carries the entity FKs
+      (customer, invoice, subscription-if-any), a price_type and the billing
+      period it covers. A customer can have several lines in a month (plan +
+      add-ons, plus one-off lines for setup fees / overages). Amounts are
+      converted from cents to dollars and to a USD reporting currency, net of
+      refunds. Recurrence is derived from price_type, not from a flag.
+    columns:
+      - name: invoice_line_item_id
+        description: Primary key. Stripe invoice line item id (il_*).
+        tests:
+          - unique
+          - not_null
+      - name: customer_id
+        description: Stripe customer id (cus_*). Native key, kept as-is.
+        tests:
+          - not_null
+      - name: invoice_id
+        description: The invoice this line belongs to (in_*).
+        tests:
+          - not_null
+      - name: subscription_id
+        description: >
+          The subscription this line belongs to (sub_*), when any. Present on
+          recurring lines, empty on one-off lines. NOTE: this is not used to
+          decide recurrence, price_type is.
+      - name: product
+        description: What was billed, e.g. 'Pro plan', 'Add-on: extra seats', 'Usage overage'.
+      - name: price_type
+        description: >
+          'recurring' (a subscription plan or add-on) or 'one_time' (setup fee,
+          usage overage). This is the recurrence signal, mirroring Stripe's Price
+          object. Recurring revenue is built from the recurring lines only.
+        tests:
+          - not_null
+          - accepted_values:
+              values: ["recurring", "one_time"]
+      - name: payment_status
+        description: Whether the line's payment succeeded.
+        tests:
+          - accepted_values:
+              values: ["paid", "failed"]
+      - name: currency
+        description: Native ISO currency code, lowercase.
+        tests:
+          - accepted_values:
+              values: ["usd", "eur", "gbp"]
+      - name: period_start
+        description: Start of the period this line bills for (first of month for recurring).
+        tests:
+          - not_null
+      - name: period_end
+        description: End of the billing period (exclusive). Equals period_start for one-off lines.
+      - name: billing_month
+        description: The calendar month this line's revenue belongs to (from period_start).
+        tests:
+          - not_null
+      - name: fx_rate_to_usd
+        description: Static FX rate applied to convert the native currency to USD.
+        tests:
+          - not_null
+      - name: net_amount_usd
+        description: >
+          Line amount net of refunds, expressed in USD. For recurring paid lines
+          this is the figure summed into MRR downstream.
+        tests:
+          - not_null
+      - name: is_recurring_revenue
+        description: >
+          True when the line is PAID and price_type = 'recurring'. One-off lines
+          (setup fees, overages) and failed payments are false, so they never
+          enter MRR. This is the filter the intermediate layer applies before
+          aggregating per customer per month.
+        tests:
+          - not_null

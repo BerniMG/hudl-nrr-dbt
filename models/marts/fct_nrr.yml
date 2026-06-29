@@ -1,0 +1,107 @@
+version: 2
+
+models:
+  - name: fct_nrr
+    description: >
+      Net Revenue Retention (NRR) by month and billing source, with a 'combined'
+      roll-up giving the unified post-acquisition view across Hudl (Zuora) and the
+      acquired company (Stripe). Each row is a period-over-period revenue bridge
+      for the cohort of customers active in the prior period: starting MRR plus
+      expansion, minus contraction and churn, yields the cohort's ending MRR.
+      New business is reported separately and is excluded from NRR by definition.
+      Ratios are decimals (1.05 = 105%); the comparison window is set by the
+      `nrr_lookback_months` variable (default 1 = month-over-month).
+      See docs/nrr_definitions.md and docs/semantic_layer.md for full definitions.
+    tests:
+      - dbt_utils.unique_combination_of_columns:
+          combination_of_columns:
+            - billing_month
+            - source_system
+    columns:
+      - name: nrr_key
+        description: Surrogate key for the grain (billing_month + source_system).
+        tests:
+          - unique
+          - not_null
+      - name: billing_month
+        description: First-of-month date the metrics are reported for.
+        tests:
+          - not_null
+      - name: source_system
+        description: Billing source, or 'combined' for the unified roll-up.
+        tests:
+          - not_null
+          - accepted_values:
+              values: ["zuora", "stripe", "combined"]
+      - name: starting_mrr
+        description: MRR of the cohort active in the prior period (the retention base).
+        tests:
+          - dbt_utils.expression_is_true:
+              expression: ">= 0"
+      - name: expansion_mrr
+        description: MRR gained from existing customers who grew vs the prior period.
+        tests:
+          - dbt_utils.expression_is_true:
+              expression: ">= 0"
+      - name: contraction_mrr
+        description: MRR lost from existing customers who shrank but did not churn.
+        tests:
+          - dbt_utils.expression_is_true:
+              expression: ">= 0"
+      - name: churned_mrr
+        description: MRR lost from customers who dropped to zero this period.
+        tests:
+          - dbt_utils.expression_is_true:
+              expression: ">= 0"
+      - name: cohort_ending_mrr
+        description: >
+          Ending MRR of the starting cohort (= starting + expansion - contraction
+          - churn). Numerator of NRR.
+        tests:
+          - dbt_utils.expression_is_true:
+              expression: ">= 0"
+      - name: new_mrr
+        description: MRR from customers new in this period. Excluded from NRR.
+        tests:
+          - dbt_utils.expression_is_true:
+              expression: ">= 0"
+      - name: net_revenue_retention
+        description: >
+          cohort_ending_mrr / starting_mrr, as a decimal (1.05 = 105%). Null when
+          there is no starting base (e.g. the first month of history).
+      - name: gross_revenue_retention
+        description: >
+          (starting_mrr - contraction_mrr - churned_mrr) / starting_mrr. Caps at
+          1.0 because it ignores expansion. Null with no starting base.
+      - name: existing_customers_bop
+        description: >
+          Number of customers at the BEGINNING of the period (BOP), i.e. those
+          with recurring revenue in the prior period (prior_mrr > 0). This is
+          exactly the cohort the NRR ratio is calculated on (its MRR is
+          starting_mrr, the NRR denominator). New customers acquired this period
+          are NOT included here.
+      - name: churned_customers
+        description: >
+          Count of existing_customers_bop who dropped to zero MRR this period
+          (fully cancelled / suspended / fully refunded). These are the customers
+          whose lost revenue is churned_mrr in the NRR bridge.
+      - name: new_customers
+        description: >
+          Count of customers acquired DURING the period (no revenue in the prior
+          period, revenue now). Their revenue is new_mrr and is EXCLUDED from the
+          NRR ratio by definition, NRR measures only the pre-existing base.
+      - name: total_customers_eop
+        description: >
+          Total active customers at the END of the period (EOP) = retained
+          existing customers + new customers. Satisfies the count bridge
+          existing_customers_bop - churned_customers + new_customers =
+          total_customers_eop. (Expansion/contraction do not affect this count;
+          they move MRR, not headcount.)
+      - name: expanded_customers
+        description: >
+          Supporting detail: count of existing_customers_bop whose MRR increased
+          this period. Does not change the customer-count bridge.
+      - name: contracted_customers
+        description: >
+          Supporting detail: count of existing_customers_bop whose MRR decreased
+          but stayed above zero. Does not change the customer-count bridge.

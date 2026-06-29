@@ -1,0 +1,72 @@
+version: 2
+
+models:
+  - name: stg_zuora
+    description: >
+      Cleaned Zuora rate-plan-charge versions, one row per charge version. Every
+      recurring charge is normalised to a monthly recurring revenue (MRR) figure
+      so downstream models are cadence-agnostic. effective_end_date is exclusive
+      (null = currently active).
+    columns:
+      - name: charge_id
+        description: Primary key. Unique id of the rate-plan-charge version.
+        tests:
+          - unique
+          - not_null
+      - name: subscription_id
+        description: Subscription the charge belongs to.
+        tests:
+          - not_null
+      - name: customer_id
+        description: Customer account id (Zuora account_id). Native key, kept as-is.
+        tests:
+          - not_null
+      - name: customer_name
+        description: Human-readable account name.
+      - name: customer_segment
+        description: Go-to-market segment of the account.
+        tests:
+          - not_null
+          - accepted_values:
+              values: ["High School", "College", "Club", "Professional"]
+      - name: product_name
+        description: Hudl product (e.g. Hudl Pro, Hudl Elite, Hudl Focus, Sportscode).
+      - name: charge_type
+        description: Whether the charge recurs or is one-time.
+        tests:
+          - accepted_values:
+              values: ["Recurring", "OneTime"]
+      - name: billing_period
+        description: Billing cadence of the charge.
+        tests:
+          - accepted_values:
+              values: ["Month", "Annual"]
+      - name: subscription_status
+        description: Lifecycle status of the subscription.
+        tests:
+          - accepted_values:
+              values: ["Active", "Cancelled", "Suspended"]
+      - name: mrr
+        description: >
+          Monthly recurring revenue for this charge version in USD. Annual
+          amounts are divided by 12; one-time charges are 0.
+        tests:
+          - not_null
+          - dbt_utils.expression_is_true:
+              expression: ">= 0"
+      - name: is_recurring_revenue
+        description: >
+          True for Recurring charges (excludes one-time charges such as setup
+          fees). Status is deliberately ignored, the effective-date window,
+          not the current subscription_status, governs which months earned
+          revenue, so a later cancellation does not erase prior months.
+        tests:
+          - not_null
+      - name: effective_start_date
+        description: First date this charge version is active.
+        tests:
+          - not_null
+      - name: effective_end_date
+        description: Exclusive end date of the charge version; null while active.
+      - name: currency
+        description: Charge currency (USD for all enterprise accounts).

@@ -1,0 +1,64 @@
+name: "hudl_revenue"
+version: "1.0.0"
+config-version: 2
+
+profile: "hudl_revenue"
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+# --------------------------------------------------------------------------- #
+# Project variables
+# --------------------------------------------------------------------------- #
+vars:
+  # Bounds for the monthly date spine used to build the NRR time series.
+  # spine_end is EXCLUSIVE (dbt_utils.date_spine convention). Data spans
+  # Jan 2025 through Jun 2026.
+  nrr_spine_start: "2025-01-01"
+  nrr_spine_end: "2026-07-01"
+
+  # How many months back to compare when measuring retention. 1 = month-over-
+  # month NRR (default). Set to 12 for trailing-twelve-month NRR once the
+  # history is long enough.
+  nrr_lookback_months: 1
+
+  # Static FX rates to a USD reporting currency. In production these would come
+  # from a daily rates feed; held constant here for a reproducible mock.
+  fx_eur_to_usd: 1.08
+  fx_gbp_to_usd: 1.27
+
+# --------------------------------------------------------------------------- #
+# Materialisation strategy per layer (medallion architecture)
+# --------------------------------------------------------------------------- #
+models:
+  hudl_revenue:
+    staging:
+      +materialized: view
+      +schema: staging
+    intermediate:
+      +materialized: ephemeral
+    marts:
+      +materialized: table
+      +schema: marts
+
+seeds:
+  hudl_revenue:
+    +schema: raw
+    zuora_subscriptions:
+      +column_types:
+        charge_amount: numeric(18,2)
+    stripe_transactions:
+      +column_types:
+        amount: integer
+        amount_refunded: integer
+        created: integer
+        period_start: date
+        period_end: date
