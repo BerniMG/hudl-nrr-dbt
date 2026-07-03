@@ -82,7 +82,7 @@ sources:
             tests:
               - not_null
           - name: price_type
-            description: 'recurring' (plan/add-on) or 'one_time' (setup fee, overage).
+            description: "'recurring' (plan/add-on) or 'one_time' (setup fee, overage)."
             tests:
               - accepted_values:
                   values: ["recurring", "one_time"]

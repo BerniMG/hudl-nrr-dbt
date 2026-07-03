@@ -30,7 +30,7 @@ models:
           recurring lines, empty on one-off lines. NOTE: this is not used to
           decide recurrence, price_type is.
       - name: product
-        description: What was billed, e.g. 'Pro plan', 'Add-on: extra seats', 'Usage overage'.
+        description: "What was billed, e.g. 'Pro plan', 'Add-on: extra seats', 'Usage overage'."
       - name: price_type
         description: >
           'recurring' (a subscription plan or add-on) or 'one_time' (setup fee,
